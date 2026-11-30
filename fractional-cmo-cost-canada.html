@@ -45,7 +45,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@type": "Article",
       "@id": "https://www.optivusprof.ca/fractional-cmo-cost-canada.html#article",
       "headline": "Fractional CMO Cost in Canada: Complete Pricing Guide",
-      "description": "How much does a fractional CMO cost in Canada? Retainer rates, fixed-fee options, and a transparent breakdown of Optivus pricing.",
+      "description": "How much does a fractional CMO cost in Canada? Retainer ranges, what drives the price, and how Optivus engagements are structured.",
       "datePublished": "2025-06-01",
       "dateModified": "2026-10-14",
       "author": {"@type":"Person","name":"Dean Reid","url":"https://www.optivusprof.ca/philosophy.html#about"},
@@ -778,11 +778,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <img src="assets/logo.png" alt="Optivus" width="50" height="50">
   </a>
   <ul id="onav-links" role="list">
-    <li><a href="/">Revenue Architect</a></li>
-    <li><a href="revenue-leak-review.html">Revenue Leak Review</a></li>
-    <li><a href="revenue-engine-audit.html">Free Audit</a></li>
+    <li><a href="growth-leadership.html">Growth Leadership</a></li>
+    <li><a href="growth-discovery.html">Growth Discovery</a></li>
+    <li><a href="symphony.html">Optivus Symphony</a></li>
     <li>
-      <span>Insights &#9662;</span>
+      <span>Resources &#9662;</span>
       <div class="onav-sub">
         <a href="resources.html">All Resources &amp; Tools</a>
         <a href="resources.html#blog">Intelligence Series</a>
@@ -792,7 +792,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span>About Dean &#9662;</span>
       <div class="onav-sub">
         <a href="philosophy.html#about">About Dean Reid</a>
-        <a href="philosophy.html">Our Philosophy</a>
+        <a href="agency-partners.html">Agency Partners</a>
         <a href="fractional-cmo-calgary.html">Fractional CMO in Calgary</a>
       </div>
     </li>
@@ -804,13 +804,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 (function() {
   var target = document.currentScript;
   window.addEventListener('load', function() {
-    if (!window.calendar || !window.calendar.schedulingButton) return;
-    calendar.schedulingButton.load({
-      url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0vwcmmCRjR0JZoEVRIWoZq0R1xyJqWu90X9AHkEg8M-2rTOXRbfgdyETWvncK4DjOvUsf9_0EJ?gv=true',
-      color: '#10B981',
-      label: 'Book a Call',
-      target,
-    });
+    if (window.calendar && window.calendar.schedulingButton) {
+      window.calendar.schedulingButton.load({
+        url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0vwcmmCRjR0JZoEVRIWoZq0R1xyJqWu90X9AHkEg8M-2rTOXRbfgdyETWvncK4DjOvUsf9_0EJ?gv=true',
+        color: '#10B981',
+        label: 'Book a Growth Conversation',
+        target,
+      });
+    } else if (target && target.parentNode) {
+      var a = document.createElement('a');
+      a.id = 'onav-cta';
+      a.href = 'https://calendar.app.google/5v6oNJ8jHkWMVzTTA';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = 'Book a Growth Conversation';
+      target.parentNode.insertBefore(a, target);
+    }
   });
 })();
 </script></span>
@@ -818,27 +827,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div id="onav-drw" aria-label="Mobile menu">
   <button id="onav-drw-x" aria-label="Close">&#x2715;</button>
-  <a href="/">Revenue Architect</a>
-  <a href="revenue-leak-review.html">Revenue Leak Review</a>
-  <a href="revenue-engine-audit.html">Free Audit</a>
-  <p class="onav-drw-lbl">Insights</p>
+  <a href="/">Home</a>
+  <a href="growth-leadership.html">Growth Leadership</a>
+  <a href="growth-discovery.html">Growth Discovery</a>
+  <a href="symphony.html">Optivus Symphony</a>
+  <p class="onav-drw-lbl">Resources</p>
   <a href="resources.html" class="opt-dl">All Resources &amp; Tools</a>
   <a href="resources.html#blog" class="opt-dl">Intelligence Series</a>
   <p class="onav-drw-lbl">About Dean</p>
   <a href="philosophy.html#about" class="opt-dl">About Dean Reid</a>
-  <a href="philosophy.html" class="opt-dl">Our Philosophy</a>
+  <a href="agency-partners.html" class="opt-dl">Agency Partners</a>
   <a href="fractional-cmo-calgary.html" class="opt-dl">Fractional CMO in Calgary</a>
   <script>
 (function() {
   var target = document.currentScript;
   window.addEventListener('load', function() {
-    if (!window.calendar || !window.calendar.schedulingButton) return;
-    calendar.schedulingButton.load({
-      url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0vwcmmCRjR0JZoEVRIWoZq0R1xyJqWu90X9AHkEg8M-2rTOXRbfgdyETWvncK4DjOvUsf9_0EJ?gv=true',
-      color: '#10B981',
-      label: 'Book a Discovery Call',
-      target,
-    });
+    if (window.calendar && window.calendar.schedulingButton) {
+      window.calendar.schedulingButton.load({
+        url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0vwcmmCRjR0JZoEVRIWoZq0R1xyJqWu90X9AHkEg8M-2rTOXRbfgdyETWvncK4DjOvUsf9_0EJ?gv=true',
+        color: '#10B981',
+        label: 'Book a Growth Conversation',
+        target,
+      });
+    } else if (target && target.parentNode) {
+      var a = document.createElement('a');
+      a.id = 'onav-drw-cta';
+      a.href = 'https://calendar.app.google/5v6oNJ8jHkWMVzTTA';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = 'Book a Growth Conversation';
+      target.parentNode.insertBefore(a, target);
+    }
   });
 })();
 </script>
@@ -854,7 +873,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="eyebrow">Transparent Pricing · 2026 · Canada</p>
     <h1 class="page-title">Fractional CMO Cost in Canada:<br><span>The Complete Pricing Guide.</span></h1>
     <p class="page-meta">
-      By <a href="philosophy.html#about">Dean Reid</a>, Fractional CMO (Revenue Architect) · Optivus
+      By <a href="philosophy.html#about">Dean Reid</a>, Fractional CMO · Optivus
       <span class="meta-div"></span>
       Updated October 2026
     </p>
@@ -866,53 +885,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h2>The direct answer: how much does a fractional CMO cost in Canada?</h2>
   <div class="answer-block">
     <p class="answer-q">Direct answer, 2026:</p>
-    <p>A fractional CMO in Canada costs <strong>$6,000–$12,000 per month</strong> on a retainer basis. The range reflects scope: days per week, whether the CMO manages a team, and the complexity of the marketing function. A 90-day Strategy Sprint runs about $24,000 ($8,000 a month). This compares to <strong>$250,000–$350,000 in total annual compensation</strong> for a full-time CMO. At Optivus, most engagements start with a $3,500 Revenue Leak Review, so you see the quality of the thinking before committing to a retainer.</p>
+    <p>A fractional CMO in Canada costs <strong>$6,000–$12,000 per month</strong> on a retainer basis. The range reflects scope: days per week, whether the CMO manages a team, and the complexity of the marketing function. This compares to <strong>$250,000–$350,000 in total annual compensation</strong> for a full-time CMO. At Optivus, engagements start with a flat-fee, two-week <a href="growth-discovery.html">Growth Discovery</a>, so you see the quality of the thinking before committing to monthly <a href="growth-leadership.html">Growth Leadership</a>.</p>
   </div>
 
-  <h2>Optivus pricing - what you pay, exactly</h2>
+  <h2>How Optivus engagements are structured</h2>
   <div class="price-cards">
     <div class="price-card featured">
       <div class="price-tag">Start here</div>
-      <div class="price-name"><a href="revenue-leak-review.html" style="color:inherit">Revenue Leak Review</a></div>
-      <div class="price-amount">$3,500<span> fixed, 10 days</span></div>
-      <div class="price-desc">Your three biggest revenue leaks, measured on your own data, with a dollar figure on each and a 30-day fix plan. Fully credited toward the Strategy Sprint.</div>
+      <div class="price-name"><a href="growth-discovery.html" style="color:inherit">Growth Discovery</a></div>
+      <div class="price-amount">Flat fee<span> two weeks</span></div>
+      <div class="price-desc">Your three most important growth constraints, an assessment of your team, agencies and marketing investment, a leadership recommendation and a 30-day action plan. The full fee is deducted from your first Growth Leadership invoice if you continue.</div>
     </div>
     <div class="price-card">
-      <div class="price-name">90-Day Strategy Sprint</div>
-      <div class="price-amount">$8,000<span> /month for 3 months</span></div>
-      <div class="price-desc">ICP, positioning and channel plan in writing within 30 to 45 days, then 60 days running it with your team. Includes the Growth Playbook.</div>
+      <div class="price-name"><a href="growth-leadership.html" style="color:inherit">Growth Leadership</a></div>
+      <div class="price-amount">Flat monthly fee<span> set by scope</span></div>
+      <div class="price-desc">Fractional CMO leadership: a budgeted 90-day plan, the staff and agency plan, agency selection, and monthly leadership of your team and agencies. Typically the equivalent of four days a month. 30 days' notice, no fixed term.</div>
     </div>
     <div class="price-card">
-      <div class="price-name">Fractional CMO Retainer</div>
-      <div class="price-amount">$6,000–$12,000<span> /month</span></div>
-      <div class="price-desc">One strategy day a month, a weekly CEO check-in, async access and a quarterly board-ready review. 6-month minimum after the Sprint.</div>
+      <div class="price-name"><a href="board-advisor.html" style="color:inherit">Board-Level Growth Advisor</a></div>
+      <div class="price-amount">Flat monthly fee<span> lighter scope</span></div>
+      <div class="price-desc">Independent commercial oversight at the governance level, for companies preparing for investment, acquisition or expansion.</div>
     </div>
-    <div class="price-card">
-      <div class="price-name">Growth Playbook only</div>
-      <div class="price-amount">$15,000–$30,000<span> one-time</span></div>
-      <div class="price-desc">For teams that want the 30-day GTM strategy, ICP, positioning and 90-day roadmap without ongoing support.</div>
-    </div>
-    <div class="price-card">
-      <div class="price-name">Board Growth Advisor</div>
-      <div class="price-amount">$3,000–$6,000<span> /month</span></div>
-      <div class="price-desc">Fractional board seat. Commercial strategy review, marketing governance, and CEO advisory. Lighter time commitment than full CMO retainer.</div>
-    </div>
-    <div class="price-card">
-      <div class="price-name">AI for Marketing (90 days)</div>
-      <div class="price-amount">$20,000–$40,000<span> fixed</span></div>
-      <div class="price-desc">90-day engagement to integrate AI tools, build governance, and train your marketing team. Full playbook and SOPs included.</div>
-    </div>
-    <div class="price-card">
-      <div class="price-name">Customer Journey &amp; CX Audit</div>
-      <div class="price-amount">$12,000–$25,000<span> fixed</span></div>
-      <div class="price-desc">End-to-end audit from first impression through renewal. Prioritized gap list and implementation roadmap delivered.</div>
-    </div>
-    <div class="price-card">
-      <div class="price-name">Thought Leadership Partner</div>
-      <div class="price-amount">$2,500–$5,000<span> /month</span></div>
-      <div class="price-desc">Monthly retainer for consistent executive voice on LinkedIn and owned channels. Ghostwriting, strategy, and publishing included.</div>
-    </div>
-  </div>
+</div>
 
   <h2>The real cost comparison: fractional vs. every alternative</h2>
 
@@ -924,7 +918,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="cb-row"><div class="cb-label">Recruiting fees (20–30% of first year salary)</div><div class="cb-value red">$40,000–$84,000 one-time</div></div>
     <div class="cb-row"><div class="cb-label">Time to productivity (6–12 months)</div><div class="cb-value red">$100,000–$280,000 in salary paid pre-output</div></div>
     <div class="cb-row cb-total"><div class="cb-label">Full-time CMO - total year 1 cost</div><div class="cb-value red">$380,000–$634,000+</div></div>
-    <div class="cb-row" style="margin-top:2px;"><div class="cb-label">Fractional CMO retainer (Optivus, 12 months)</div><div class="cb-value green">$72,000–$144,000</div></div>
+    <div class="cb-row" style="margin-top:2px;"><div class="cb-label">Fractional CMO retainer (12 months, typical range)</div><div class="cb-value green">$72,000–$144,000</div></div>
     <div class="cb-row cb-total"><div class="cb-label">Year 1 saving vs. full-time hire</div><div class="cb-value green">$236,000–$490,000+</div></div>
   </div>
 
@@ -946,19 +940,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="faq-section" itemscope itemtype="https://schema.org/FAQPage">
     <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <button class="faq-q" aria-expanded="false"><span itemprop="name">Is there a minimum commitment for a fractional CMO retainer?</span><span class="faq-arrow">▾</span></button>
-      <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Optivus engagements start with a fixed-fee Revenue Leak Review, then a 90-day Strategy Sprint. The retainer that follows has a 6-month minimum, because marketing strategy needs time to compound. After the initial term, engagements continue month-to-month with 30 days' notice to exit. There is no long-term lock-in, no equity requirement, and no severance liability.</p></div>
+      <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Optivus engagements have no minimum term. They start with a flat-fee, two-week Growth Discovery, then continue as monthly Growth Leadership with 30 days' notice to exit. There is no long-term lock-in, no equity requirement and no severance liability.</p></div>
     </div>
     <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <button class="faq-q" aria-expanded="false"><span itemprop="name">Can a fractional CMO work on a project basis instead of a retainer?</span><span class="faq-arrow">▾</span></button>
-      <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. The Growth Playbook in 30 Days ($15,000–$30,000) and the Customer Journey &amp; CX Audit ($12,000–$25,000) are both fixed-fee project engagements with no ongoing commitment. These are best for companies that need a specific strategic deliverable - a complete GTM strategy, an ICP definition, or a customer journey diagnosis - without the ongoing CMO retainer. Many companies start with a project engagement and move to a retainer once they've seen the quality of the work.</p></div>
+      <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes, for a defined first step. Growth Discovery is a flat-fee, two-week engagement with no ongoing commitment. You keep the assessment, the three prioritized growth constraints and the 30-day action plan whether or not you continue.</p></div>
     </div>
     <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <button class="faq-q" aria-expanded="false"><span itemprop="name">What does the retainer fee actually include?</span><span class="faq-arrow">▾</span></button>
-      <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">The retainer covers Dean Reid's time and expertise across the agreed scope: one strategy day a month, a weekly CEO check-in and async access between sessions. This includes leadership team attendance and reporting, strategic planning sessions, marketing team management and direction, agency briefing and oversight, and direct execution of strategic deliverables (positioning documents, channel strategies, ICP frameworks, demand generation architectures). It does not include agency fees, media spend, technology subscriptions, or third-party vendor costs - those are managed on your behalf but billed separately.</p></div>
+      <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">The retainer covers Dean Reid's time and expertise across the agreed scope: typically the equivalent of four days a month across working sessions, agency meetings, preparation and reporting. This includes leadership team attendance and reporting, strategic planning sessions, marketing team management and direction, agency briefing and oversight, and direct execution of strategic deliverables (positioning documents, channel strategies, ICP frameworks, demand generation architectures). It does not include agency fees, media spend, technology subscriptions, or third-party vendor costs - those are managed on your behalf but billed separately.</p></div>
     </div>
     <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <button class="faq-q" aria-expanded="false"><span itemprop="name">How does Optivus pricing compare to other fractional CMOs in Canada?</span><span class="faq-arrow">▾</span></button>
-      <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Optivus pricing ($6,000–$12,000/month) is consistent with the Canadian market rate for experienced fractional CMOs. Less experienced practitioners or marketing managers rebranded as "fractional CMOs" may offer lower rates ($3,000–$5,000/month) - but the strategic depth and accountability are proportionally limited. The right question is not who is cheapest but who has demonstrable results at your revenue stage. A fractional CMO who built a $989M pipeline at TELUS and drove 27x MQL growth at Veriforce prices differently than someone with limited senior-level experience.</p></div>
+      <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Optivus works on flat monthly fees set by scope, in line with the Canadian market for experienced fractional CMOs, and never bills by the hour. Lower-priced practitioners exist, but the strategic depth and accountability are usually limited. The right question is not who is cheapest but who has demonstrable results and can lead your team and agencies.</p></div>
     </div>
   </div>
 
@@ -966,8 +960,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h2>30 minutes answers<br><span>whether this makes financial sense.</span></h2>
     <p>No pitch. A direct conversation about your company's situation, the scope you'd need, and the cost. Walk away with clarity - whether you hire Optivus or not.</p>
     <div class="cta-btns">
-      <a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener" class="btn-green">Book a Free Discovery Call &rarr;</a>
-      <a href="revenue-leak-review.html" class="btn-outline">See the Revenue Leak Review</a>
+      <a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener" class="btn-green">Book a Growth Conversation &rarr;</a>
+      <a href="growth-discovery.html" class="btn-outline">See Growth Discovery</a>
     </div>
   </div>
 </div>
@@ -994,32 +988,41 @@ document.querySelectorAll('.faq-q').forEach(function(btn){
 
 <footer>
   <div class="footer-body">
+
+    <!-- Brand column -->
     <div class="footer-col-brand">
       <p class="foot-brand">Dean <span>Reid</span></p>
-      <p class="foot-sub">Revenue Architect &nbsp;&middot;&nbsp; B2B Commercial Strategist &nbsp;&middot;&nbsp; Canada</p>
-      <p class="foot-desc">Fractional marketing leadership for B2B companies that need senior strategy without the full-time overhead. Scoped to your situation. </p>
+      <p class="foot-sub">Fractional CMO &nbsp;&middot;&nbsp; Optivus &nbsp;&middot;&nbsp; Calgary, Canada</p>
+      <p class="foot-desc">Optivus provides Fractional CMO growth leadership to founder-led B2B companies, powered by Optivus Symphony, a proprietary business intelligence and analytical system. Based in Calgary, working across Canada.</p>
       <div class="footer-social">
-        <a href="https://www.linkedin.com/in/deanreid1/" target="_blank" rel="noopener" aria-label="LinkedIn" style="width:34px;height:34px;border-radius:6px;background:rgba(52,211,153,.08);border:1px solid rgba(52,211,153,.2);display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font-size:11px;font-weight:700;">in</a>
-        <a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener" aria-label="Book a call" style="width:34px;height:34px;border-radius:6px;background:rgba(52,211,153,.08);border:1px solid rgba(52,211,153,.2);display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font-size:11px;">&#128197;</a>
+        <a href="https://www.linkedin.com/in/deanreid1/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+        </a>
+        <a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener" aria-label="Book a Growth Conversation">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </a>
       </div>
     </div>
+
+    <!-- Nav column -->
     <div class="footer-col-nav">
       <p class="footer-col-heading">Work with Optivus</p>
       <ul class="footer-col-links">
-        <li><a href="revenue-leak-review.html">Revenue Leak Review</a></li>
-        <li><a href="/">Revenue Architect for B2B Growth</a></li>
-        <li><a href="growth-playbook.html">Growth Playbook in 30 Days</a></li>
+        <li><a href="growth-leadership.html">Growth Leadership</a></li>
+        <li><a href="growth-discovery.html">Growth Discovery</a></li>
+        <li><a href="symphony.html">Optivus Symphony</a></li>
         <li><a href="board-advisor.html">Board-Level Growth Advisor</a></li>
-        <li><a href="cx-audit.html">Customer Journey &amp; CX Audit</a></li>
-        <li><a href="ai-for-marketing.html">AI for Marketing</a></li>
         <li><a href="thought-leadership.html">Executive Thought-Leadership Partner</a></li>
+        <li><a href="agency-partners.html">Agency Partners</a></li>
         <li><a href="fractional-cmo-calgary.html">Fractional CMO in Calgary</a></li>
       </ul>
     </div>
+
   </div>
+
   <div class="footer-bottom">
-    <p>&#169; 2026 Optivus. Revenue Architecture. Calgary, Alberta, Canada. &nbsp;&middot;&nbsp; <a href="privacy-policy.html" style="color:rgba(255,255,255,.55);">Privacy Policy</a></p>
-    <p>Revenue Architect &nbsp;&middot;&nbsp; Board Advisor &nbsp;&middot;&nbsp; AI Marketing &nbsp;&middot;&nbsp; B2B Growth Strategy &nbsp;&middot;&nbsp; Go-To-Market Consultant</p>
+    <p>&copy; 2026 Optivus. Calgary, Canada. &nbsp;&middot;&nbsp; <a href="privacy-policy.html" style="color:rgba(255,255,255,0.6);text-decoration:none;">Privacy Policy</a></p>
+    <p>Fractional CMO &nbsp;&middot;&nbsp; Growth Leadership &nbsp;&middot;&nbsp; Agency Orchestration &nbsp;&middot;&nbsp; Financial Discipline &nbsp;&middot;&nbsp; Optivus Symphony</p>
   </div>
 </footer>
 <script id="onav-js">

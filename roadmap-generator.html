@@ -18,10 +18,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,"clarity","script","x7lbqdzww4");
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Revenue Architect Roadmap Generator | Optivus</title>
-<meta name="description" content="Generate a personalized 30-60-90 day Revenue Architect roadmap in 2 minutes. Free from Optivus Calgary.">
+<title>Fractional CMO Roadmap Generator | Optivus</title>
+<meta name="description" content="Generate a personalized 30-60-90 day Fractional CMO roadmap in 2 minutes. Free from Optivus Calgary.">
 <link rel="canonical" href="https://www.optivusprof.ca/roadmap-generator.html">
-<meta property="og:title" content="Revenue Architect Roadmap Generator | Optivus">
+<meta property="og:title" content="Fractional CMO Roadmap Generator | Optivus">
 <meta property="og:image" content="https://www.optivusprof.ca/assets/logo.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{
@@ -30,10 +30,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     {
       "@type":"WebApplication",
       "@id":"https://www.optivusprof.ca/roadmap-generator.html#app",
-      "name":"Revenue Architect Roadmap Generator",
+      "name":"Fractional CMO Roadmap Generator",
       "applicationCategory":"BusinessApplication",
       "operatingSystem":"Web",
-      "description":"Generate a personalized 30-60-90 day Revenue Architect roadmap in 2 minutes based on company size, challenge, and goals.",
+      "description":"Generate a personalized 30-60-90 day Fractional CMO roadmap in 2 minutes based on company size, challenge, and goals.",
       "url":"https://www.optivusprof.ca/roadmap-generator.html",
       "creator":{"@id":"https://www.optivusprof.ca/#dean-reid"},
       "offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"},
@@ -43,7 +43,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@type":"WebPage",
       "@id":"https://www.optivusprof.ca/roadmap-generator.html#webpage",
       "url":"https://www.optivusprof.ca/roadmap-generator.html",
-      "name":"Revenue Architect Roadmap Generator | Optivus",
+      "name":"Fractional CMO Roadmap Generator | Optivus",
       "dateModified": "2026-10-14",
       "breadcrumb":{
         "@type":"BreadcrumbList",
@@ -382,7 +382,7 @@ footer{background:#0F172A;border-top:1px solid rgba(52,211,153,.1);}
    "@type": "WebPage",
    "@id": "https://www.optivusprof.ca/roadmap-generator.html#geo-webpage",
    "url": "https://www.optivusprof.ca/roadmap-generator.html",
-   "name": "Revenue Architect Roadmap Generator | Optivus",
+   "name": "Fractional CMO Roadmap Generator | Optivus",
    "dateModified": "2026-10-14",
    "inLanguage": "en-CA",
    "author": {
@@ -558,11 +558,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <img src="assets/logo.png" alt="Optivus" width="50" height="50">
   </a>
   <ul id="onav-links" role="list">
-    <li><a href="/">Revenue Architect</a></li>
-    <li><a href="revenue-leak-review.html">Revenue Leak Review</a></li>
-    <li><a href="revenue-engine-audit.html">Free Audit</a></li>
+    <li><a href="growth-leadership.html">Growth Leadership</a></li>
+    <li><a href="growth-discovery.html">Growth Discovery</a></li>
+    <li><a href="symphony.html">Optivus Symphony</a></li>
     <li>
-      <span>Insights &#9662;</span>
+      <span>Resources &#9662;</span>
       <div class="onav-sub">
         <a href="resources.html">All Resources &amp; Tools</a>
         <a href="resources.html#blog">Intelligence Series</a>
@@ -572,7 +572,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span>About Dean &#9662;</span>
       <div class="onav-sub">
         <a href="philosophy.html#about">About Dean Reid</a>
-        <a href="philosophy.html">Our Philosophy</a>
+        <a href="agency-partners.html">Agency Partners</a>
         <a href="fractional-cmo-calgary.html">Fractional CMO in Calgary</a>
       </div>
     </li>
@@ -584,13 +584,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 (function() {
   var target = document.currentScript;
   window.addEventListener('load', function() {
-    if (!window.calendar || !window.calendar.schedulingButton) return;
-    calendar.schedulingButton.load({
-      url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0vwcmmCRjR0JZoEVRIWoZq0R1xyJqWu90X9AHkEg8M-2rTOXRbfgdyETWvncK4DjOvUsf9_0EJ?gv=true',
-      color: '#10B981',
-      label: 'Book a Call',
-      target,
-    });
+    if (window.calendar && window.calendar.schedulingButton) {
+      window.calendar.schedulingButton.load({
+        url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0vwcmmCRjR0JZoEVRIWoZq0R1xyJqWu90X9AHkEg8M-2rTOXRbfgdyETWvncK4DjOvUsf9_0EJ?gv=true',
+        color: '#10B981',
+        label: 'Book a Growth Conversation',
+        target,
+      });
+    } else if (target && target.parentNode) {
+      var a = document.createElement('a');
+      a.id = 'onav-cta';
+      a.href = 'https://calendar.app.google/5v6oNJ8jHkWMVzTTA';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = 'Book a Growth Conversation';
+      target.parentNode.insertBefore(a, target);
+    }
   });
 })();
 </script></span>
@@ -598,27 +607,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div id="onav-drw" aria-label="Mobile menu">
   <button id="onav-drw-x" aria-label="Close">&#x2715;</button>
-  <a href="/">Revenue Architect</a>
-  <a href="revenue-leak-review.html">Revenue Leak Review</a>
-  <a href="revenue-engine-audit.html">Free Audit</a>
-  <p class="onav-drw-lbl">Insights</p>
+  <a href="/">Home</a>
+  <a href="growth-leadership.html">Growth Leadership</a>
+  <a href="growth-discovery.html">Growth Discovery</a>
+  <a href="symphony.html">Optivus Symphony</a>
+  <p class="onav-drw-lbl">Resources</p>
   <a href="resources.html" class="opt-dl">All Resources &amp; Tools</a>
   <a href="resources.html#blog" class="opt-dl">Intelligence Series</a>
   <p class="onav-drw-lbl">About Dean</p>
   <a href="philosophy.html#about" class="opt-dl">About Dean Reid</a>
-  <a href="philosophy.html" class="opt-dl">Our Philosophy</a>
+  <a href="agency-partners.html" class="opt-dl">Agency Partners</a>
   <a href="fractional-cmo-calgary.html" class="opt-dl">Fractional CMO in Calgary</a>
   <script>
 (function() {
   var target = document.currentScript;
   window.addEventListener('load', function() {
-    if (!window.calendar || !window.calendar.schedulingButton) return;
-    calendar.schedulingButton.load({
-      url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0vwcmmCRjR0JZoEVRIWoZq0R1xyJqWu90X9AHkEg8M-2rTOXRbfgdyETWvncK4DjOvUsf9_0EJ?gv=true',
-      color: '#10B981',
-      label: 'Book a Discovery Call',
-      target,
-    });
+    if (window.calendar && window.calendar.schedulingButton) {
+      window.calendar.schedulingButton.load({
+        url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0vwcmmCRjR0JZoEVRIWoZq0R1xyJqWu90X9AHkEg8M-2rTOXRbfgdyETWvncK4DjOvUsf9_0EJ?gv=true',
+        color: '#10B981',
+        label: 'Book a Growth Conversation',
+        target,
+      });
+    } else if (target && target.parentNode) {
+      var a = document.createElement('a');
+      a.id = 'onav-drw-cta';
+      a.href = 'https://calendar.app.google/5v6oNJ8jHkWMVzTTA';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = 'Book a Growth Conversation';
+      target.parentNode.insertBefore(a, target);
+    }
   });
 })();
 </script>
@@ -628,7 +647,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="rg-hero">
   <div class="rg-inner">
     <p class="rg-eyebrow">Free Tool &middot; Optivus</p>
-    <h1>Custom Revenue Architect<br><span>Roadmap Generator.</span></h1>
+    <h1>Custom Fractional CMO<br><span>Roadmap Generator.</span></h1>
     <p>5 inputs. 2 minutes. A personalized 30-60-90 day action plan built for your specific company stage and challenge.</p>
     <div class="rg-meta">
       <span><strong>2 min</strong> to complete</span>
@@ -660,7 +679,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div id="rg-app"></div>
 
 
-<section class="geo-wrap" aria-labelledby="geo-q"><div class="geo-qa" id="geo-qa"><p class="geo-lbl">Quick answer</p><h2 class="geo-q" id="geo-q">What does the 30-60-90 Day Roadmap Generator do?</h2><p class="geo-a">It builds a personalized 30-60-90 day marketing roadmap in about two minutes from five inputs: company revenue, current marketing situation, primary challenge, team size, and 90-day goal. The output is a printable plan in three phases, Discovery and Diagnostics, Strategy and Execution, and Scaling and Optimization, that you can take to your CEO or board.</p><p class="geo-by">By <a href="philosophy.html#about" rel="author">Dean Reid</a>, Fractional CMO (Revenue Architect), Optivus &middot; 25+ years of VP marketing leadership at TELUS, Bell Canada, SMART Technologies and Veriforce &middot; Last updated <time datetime="2026-10-14">October 2026</time></p></div></section>
+<section class="geo-wrap" aria-labelledby="geo-q"><div class="geo-qa" id="geo-qa"><p class="geo-lbl">Quick answer</p><h2 class="geo-q" id="geo-q">What does the 30-60-90 Day Roadmap Generator do?</h2><p class="geo-a">It builds a personalized 30-60-90 day marketing roadmap in about two minutes from five inputs: company revenue, current marketing situation, primary challenge, team size, and 90-day goal. The output is a printable plan in three phases, Discovery and Diagnostics, Strategy and Execution, and Scaling and Optimization, that you can take to your CEO or board.</p><p class="geo-by">By <a href="philosophy.html#about" rel="author">Dean Reid</a>, Fractional CMO, Optivus &middot; 25+ years of VP marketing leadership at TELUS, Bell Canada, SMART Technologies and Veriforce &middot; Last updated <time datetime="2026-10-14">October 2026</time></p></div></section>
 
 <section class="geo-faq" id="faq" aria-label="Frequently asked questions"><h2>Frequently asked questions</h2><details><summary>Who is the roadmap generator for?</summary><p>Founders, CEOs, and new marketing leaders at B2B companies who need a credible first-90-days plan, including companies about to bring in a fractional CMO.</p></details><details><summary>What are the three phases of the roadmap?</summary><p>Days 1 to 30 cover discovery and diagnostics, days 31 to 60 cover strategy and execution, and days 61 to 90 cover scaling and optimization, each sequenced to your answers.</p></details><details><summary>Is the roadmap generator free?</summary><p>Yes. It’s free, takes about two minutes, and the roadmap is printable.</p></details></section>
 <footer>
@@ -669,13 +688,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- Brand column -->
     <div class="footer-col-brand">
       <p class="foot-brand">Dean <span>Reid</span></p>
-      <p class="foot-sub">Revenue Architect &nbsp;·&nbsp; B2B Commercial Strategist &nbsp;·&nbsp; Canada</p>
-      <p class="foot-desc">Fractional marketing leadership for B2B companies that need senior strategy without the full-time overhead. Scoped to your situation. </p>
+      <p class="foot-sub">Fractional CMO &nbsp;&middot;&nbsp; Optivus &nbsp;&middot;&nbsp; Calgary, Canada</p>
+      <p class="foot-desc">Optivus provides Fractional CMO growth leadership to founder-led B2B companies, powered by Optivus Symphony, a proprietary business intelligence and analytical system. Based in Calgary, working across Canada.</p>
       <div class="footer-social">
         <a href="https://www.linkedin.com/in/deanreid1/" target="_blank" rel="noopener" aria-label="LinkedIn">
           <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
         </a>
-        <a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener" aria-label="Book a call">
+        <a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener" aria-label="Book a Growth Conversation">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
         </a>
       </div>
@@ -685,13 +704,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="footer-col-nav">
       <p class="footer-col-heading">Work with Optivus</p>
       <ul class="footer-col-links">
-        <li><a href="revenue-leak-review.html">Revenue Leak Review</a></li>
-        <li><a href="/">Revenue Architect for B2B Growth</a></li>
-        <li><a href="growth-playbook.html">Growth Playbook in 30 Days</a></li>
+        <li><a href="growth-leadership.html">Growth Leadership</a></li>
+        <li><a href="growth-discovery.html">Growth Discovery</a></li>
+        <li><a href="symphony.html">Optivus Symphony</a></li>
         <li><a href="board-advisor.html">Board-Level Growth Advisor</a></li>
-        <li><a href="cx-audit.html">Customer Journey &amp; CX Audit</a></li>
-        <li><a href="ai-for-marketing.html">AI for Marketing</a></li>
         <li><a href="thought-leadership.html">Executive Thought-Leadership Partner</a></li>
+        <li><a href="agency-partners.html">Agency Partners</a></li>
         <li><a href="fractional-cmo-calgary.html">Fractional CMO in Calgary</a></li>
       </ul>
     </div>
@@ -699,8 +717,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <div class="footer-bottom">
-    <p>&copy; 2025 Optivus. Revenue Architecture. Calgary, Alberta, Canada. &nbsp;&middot;&nbsp; <a href="privacy-policy.html" style="color:#34D399;text-decoration:none;">Privacy Policy</a></p>
-    <p>Revenue Architect &nbsp;&middot;&nbsp; Board Advisor &nbsp;&middot;&nbsp; AI Marketing &nbsp;&middot;&nbsp; B2B Growth Strategy &nbsp;&middot;&nbsp; Go-To-Market Consultant</p>
+    <p>&copy; 2026 Optivus. Calgary, Canada. &nbsp;&middot;&nbsp; <a href="privacy-policy.html" style="color:rgba(255,255,255,0.6);text-decoration:none;">Privacy Policy</a></p>
+    <p>Fractional CMO &nbsp;&middot;&nbsp; Growth Leadership &nbsp;&middot;&nbsp; Agency Orchestration &nbsp;&middot;&nbsp; Financial Discipline &nbsp;&middot;&nbsp; Optivus Symphony</p>
   </div>
 </footer>
 <script id="onav-js">
@@ -774,7 +792,7 @@ var STEPS = [
   {
     id: 4, sub: 'Team Size',
     q: 'What does your marketing team look like today?',
-    hint: 'This determines execution capacity and what the Revenue Architect needs to build vs. lead.',
+    hint: 'This determines execution capacity and what the Fractional CMO needs to build vs. lead.',
     cols: 2,
     opts: [
       { v:'none',  h:'No dedicated marketing person',  d:'The founder or sales leader handles marketing on top of their main role.' },
@@ -993,7 +1011,7 @@ function renderResults() {
     + kpiHtml
     + '<div class="rg-cta-box"><h3>This is the framework. We build the engine.</h3>'
     + '<p>A roadmap shows you the path. An Optivus engagement executes it - with a senior CMO embedded in your team, accountable to your pipeline targets from week one.</p>'
-    + '<a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener" class="rg-cta-a">Book a Free 30-Min Call &#8594;</a><br>'
+    + '<a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener" class="rg-cta-a">Book a Growth Conversation &rarr;</a><br>'
     + '<button class="rg-print" onclick="window.print()">Print / Save as PDF</button><br>'
     + '<button class="rg-restart-btn" onclick="restartRG()">&#8592; Generate a new roadmap</button>'
     + '</div>';
