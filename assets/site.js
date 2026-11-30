@@ -82,7 +82,7 @@
     sec.className = "rlb"; sec.setAttribute("aria-label", "Subscribe to the Optivus Newsletter");
     sec.innerHTML =
       '<div class="rlb-in"><div><h2 class="rlb-title">Subscribe to the Optivus Newsletter</h2>' +
-      '<p>One practical idea a month on finding and fixing the revenue leaks in your go-to-market. Written for CEOs of $15M to $60M B2B companies. Three minutes to read.</p></div>' +
+      '<p>One practical idea a month on finding and fixing the revenue leaks in your go-to-market. Written for founders and CEOs of growing B2B companies. Three minutes to read.</p></div>' +
       '<form novalidate><input name="name" type="text" autocomplete="given-name" placeholder="First name" aria-label="First name">' +
       '<input name="email" type="email" autocomplete="email" placeholder="Work email" aria-label="Work email" required>' +
       '<input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">' +
