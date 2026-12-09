@@ -63,7 +63,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "isPartOf": {
     "@id": "https://www.optivusprof.ca/#website"
    },
-   "dateModified": "2026-11-29",
+   "dateModified": "2026-12-09",
    "author": {
     "@id": "https://www.optivusprof.ca/#dean-reid"
    },
@@ -158,6 +158,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "telephone": "+1-403-479-6790",
    "sameAs": [
     "https://www.linkedin.com/in/deanreid1/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.optivusprof.ca/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Dean Reid",
+     "item": "https://www.optivusprof.ca/philosophy.html"
+    }
    ]
   }
  ]
@@ -2148,7 +2165,7 @@ body{padding-top:68px;}
 .dark .ov-lead,.dark .ov-p{color:#E2E8F0;}
 .ov-p strong,.ov-lead strong{color:var(--ink);}
 .dark .ov-p strong,.dark .ov-lead strong{color:#fff;}
-.ov-p a,.ov-lead a,.ov-card p a,.ov-list a{color:var(--dark-blue);font-weight:600;text-decoration:underline;text-underline-offset:3px;}
+.ov-p a,.ov-lead a,.ov-card p a,.ov-list a,.ov-note a{color:var(--dark-blue);font-weight:600;text-decoration:underline;text-underline-offset:3px;}
 .dark .ov-p a{color:var(--soft-cyan);}
 .ov-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px;}
 .ov-grid.two{grid-template-columns:repeat(2,minmax(0,1fr));}
@@ -2173,6 +2190,11 @@ body{padding-top:68px;}
 .ov-list li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--pale-blue);border:4px solid var(--ocean-blue);box-sizing:border-box;}
 .dark .ov-list li{color:#F1F5F9;}
 .ov-list.two{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;max-width:none;}
+.ov-list.no li::before{content:"\00d7";border:0;background:#F1F5F9;color:#64748B;font-size:15px;font-weight:700;line-height:18px;text-align:center;}
+.ov-cmp td:first-child{width:18%;}
+.ov-qa td:first-child{font-weight:500;width:50%;}
+.ov-qa td{color:var(--ink);}
+.ov-cmp td:last-child{color:var(--ink);font-weight:500;}
 .ov-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px;counter-reset:st;}
 .ov-step{border:1px solid var(--rule);border-radius:14px;padding:22px;background:#fff;}
 .ov-step.hl{border:2px solid var(--ocean-blue);background:#F0FDF8;box-shadow:var(--shadow-md);}
@@ -2239,6 +2261,7 @@ body{padding-top:68px;}
   .ov-tbl thead{display:none;}
   .ov-tbl td{border-bottom:0;padding:6px 18px;}
   .ov-tbl tr{border-bottom:1px solid #EEF1F4;padding:12px 0;}
+  .ov-qa td[data-label]::before,.ov-cmp td[data-label]::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#566072;font-weight:600;margin-bottom:2px;}
   .ov-lead{font-size:17px;}
 }
 
@@ -2375,10 +2398,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="ov-sec " aria-label="Career results"><div class="ov-in">
 <p class="ov-eyebrow">Career results</p>
 <h2 class="ov-h2">Results you can check</h2><div class="ov-stats">
-  <div class="ov-stat"><b>$989M</b><span>enterprise pipeline at TELUS</span></div>
   <div class="ov-stat"><b>27x</b><span>growth in marketing-qualified leads at Veriforce</span></div>
+  <div class="ov-stat"><b>$989M</b><span>enterprise pipeline at TELUS</span></div>
   <div class="ov-stat"><b>$120M to $700M</b><span>SMART Technologies' revenue growth during my time in marketing leadership</span></div>
 </div>
+<p class="ov-p" style="margin-top:22px"><strong>Not just big companies.</strong> Dean has also led marketing at smaller businesses, including Userful, TEC Canada and ComplyWorks, now Veriforce. He knows what it takes when the team is small and the founder is watching every dollar.</p>
 <p class="ov-note">Selected career results, not promises of future client results.</p>
 </div></section>
 <section class="ov-sec alt" aria-label="Education"><div class="ov-in">
@@ -2431,8 +2455,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><a href="growth-leadership.html">Growth Leadership</a></li>
         <li><a href="growth-discovery.html">Growth Discovery</a></li>
         <li><a href="symphony.html">Optivus Symphony</a></li>
-        <li><a href="board-advisor.html">Board-Level Growth Advisor</a></li>
-        <li><a href="thought-leadership.html">Executive Thought-Leadership Partner</a></li>
         <li><a href="agency-partners.html">Agency Partners</a></li>
         <li><a href="fractional-cmo-calgary.html">Fractional CMO in Calgary</a></li>
       </ul>
