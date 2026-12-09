@@ -47,7 +47,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "headline": "What Is a Fractional CMO? The Complete Guide for B2B Companies",
       "description": "A comprehensive guide to fractional CMO services - what they do, what they cost in Canada, when to hire one, and what results to expect.",
       "url": "https://www.optivusprof.ca/what-is-a-fractional-cmo.html",
-      "datePublished": "2025-01-15",
+      "datePublished": "2026-06-01",
       "dateModified": "2026-12-09",
       "inLanguage": "en-CA",
       "author": {
@@ -901,7 +901,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span>Resources &#9662;</span>
       <div class="onav-sub">
         <a href="resources.html">All Resources &amp; Tools</a>
-        <a href="resources.html#blog">Intelligence Series</a>
+        <a href="insights.html">Intelligence Series</a>
       </div>
     </li>
     <li>
@@ -950,7 +950,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="symphony.html">Optivus Symphony</a>
   <p class="onav-drw-lbl">Resources</p>
   <a href="resources.html" class="opt-dl">All Resources &amp; Tools</a>
-  <a href="resources.html#blog" class="opt-dl">Intelligence Series</a>
+  <a href="insights.html" class="opt-dl">Intelligence Series</a>
   <p class="onav-drw-lbl">About Dean</p>
   <a href="philosophy.html#about" class="opt-dl">About Dean Reid</a>
   <a href="agency-partners.html" class="opt-dl">Agency Partners</a>
@@ -1345,7 +1345,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   function renderQuestion(){document.getElementById('cscResult').classList.remove('show');var q=document.getElementById('cscQuestion');var ans=answers[current];q.innerHTML='<p class="csc-q-num">Question '+(current+1)+' of '+QUESTIONS.length+'</p><p class="csc-q-text">'+QUESTIONS[current]+'</p><div class="csc-choices"><button class="csc-choice yes-btn'+(ans===true?' sel':'')+'" onclick="cscPick(true)">Yes</button><button class="csc-choice no-btn'+(ans===false?' sel':'')+'" onclick="cscPick(false)">No</button></div><button class="csc-next'+(ans!==null?' ready':'')+'" id="cscNextBtn" onclick="cscNext()">'+(current<QUESTIONS.length-1?'Next →':'See My Result →')+'</button>';dots();}
   window.cscPick=function(val){answers[current]=val;document.querySelectorAll('.csc-choice').forEach(function(b){b.classList.remove('sel');});(val?document.querySelector('.yes-btn'):document.querySelector('.no-btn')).classList.add('sel');var nb=document.getElementById('cscNextBtn');if(nb)nb.classList.add('ready');};
   window.cscNext=function(){if(answers[current]===null)return;if(current<QUESTIONS.length-1){current++;renderQuestion();}else{showResult();}};
-  function showResult(){var yesCount=answers.filter(function(a){return a===true;}).length;document.getElementById('cscQuestion').innerHTML='';document.getElementById('cscDots').innerHTML='';var r=document.getElementById('cscResult');r.classList.add('show');if(yesCount>=3){r.innerHTML='<div class="csc-result-strong"><p class="r-eye">Your Result</p><div class="r-score">'+yesCount+'/5</div><p class="r-label">signals aligned with a fractional CMO engagement</p><p class="r-headline">A full-time CMO search will likely cost you 6–12 months and $250K–$350K before you see strategic output.</p><p class="r-body">A fractional engagement gets you the same strategic output in 30–45 days - without the recruiting cycle, the onboarding ramp, or the full-time comp commitment.</p><a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener" class="csc-result-cta">Book a Growth Conversation &rarr;</a></div><button class="csc-restart" onclick="cscRestart()">← Retake the scorecard</button>';}else{r.innerHTML='<div class="csc-result-soft"><p class="r-headline">You may not be ready for a fractional CMO yet - and that’s useful to know.</p><p class="r-body">With '+yesCount+' out of 5 signals present, the immediate constraint is likely upstream. <a href="roadmap-generator.html">Generate a custom 30-60-90 day roadmap</a> for your situation, or <a href="resources.html#blog">read the Fractional CMO Intelligence articles</a> before making any hire.</p></div><button class="csc-restart" onclick="cscRestart()">← Retake the scorecard</button>';}}
+  function showResult(){var yesCount=answers.filter(function(a){return a===true;}).length;document.getElementById('cscQuestion').innerHTML='';document.getElementById('cscDots').innerHTML='';var r=document.getElementById('cscResult');r.classList.add('show');if(yesCount>=3){r.innerHTML='<div class="csc-result-strong"><p class="r-eye">Your Result</p><div class="r-score">'+yesCount+'/5</div><p class="r-label">signals aligned with a fractional CMO engagement</p><p class="r-headline">A full-time CMO search will likely cost you 6–12 months and $250K–$350K before you see strategic output.</p><p class="r-body">A fractional engagement gets you the same strategic output in 30–45 days - without the recruiting cycle, the onboarding ramp, or the full-time comp commitment.</p><a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener" class="csc-result-cta">Book a Growth Conversation &rarr;</a></div><button class="csc-restart" onclick="cscRestart()">← Retake the scorecard</button>';}else{r.innerHTML='<div class="csc-result-soft"><p class="r-headline">You may not be ready for a fractional CMO yet - and that’s useful to know.</p><p class="r-body">With '+yesCount+' out of 5 signals present, the immediate constraint is likely upstream. <a href="roadmap-generator.html">Generate a custom 30-60-90 day roadmap</a> for your situation, or <a href="insights.html">read the Fractional CMO Intelligence articles</a> before making any hire.</p></div><button class="csc-restart" onclick="cscRestart()">← Retake the scorecard</button>';}}
   window.cscRestart=function(){answers=new Array(QUESTIONS.length).fill(null);current=0;renderQuestion();};
   if(document.readyState!=='loading')renderQuestion();else document.addEventListener('DOMContentLoaded',renderQuestion);
 })();

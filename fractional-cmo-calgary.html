@@ -168,7 +168,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    ]
   },
   {
-   "@type": "Organization",
+   "@type": [
+    "Organization",
+    "ProfessionalService"
+   ],
    "@id": "https://www.optivusprof.ca/#optivus",
    "name": "Optivus",
    "url": "https://www.optivusprof.ca/",
@@ -180,7 +183,27 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "founder": {
     "@id": "https://www.optivusprof.ca/#dean-reid"
    },
-   "areaServed": "Canada",
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Calgary"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Alberta"
+    },
+    {
+     "@type": "Country",
+     "name": "Canada"
+    }
+   ],
+   "knowsAbout": [
+    "Fractional CMO",
+    "B2B marketing strategy",
+    "Marketing agency management",
+    "Marketing ROI",
+    "Go-to-market strategy"
+   ],
    "address": {
     "@type": "PostalAddress",
     "addressLocality": "Cochrane",
@@ -2351,6 +2374,15 @@ body{padding-top:68px;}
   .ov-qa td[data-label]::before,.ov-cmp td[data-label]::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#566072;font-weight:600;margin-bottom:2px;}
   .ov-lead{font-size:17px;}
 }
+p.dx-kicker{margin:0 0 16px;}
+.ins-list{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:0;max-width:900px;}
+.ins-list li{border-top:1px solid var(--rule);}
+.ins-list li:last-child{border-bottom:1px solid var(--rule);}
+.ins-list a{display:block;padding:22px 0;text-decoration:none;color:inherit;}
+.ins-list a:hover .ins-t{color:var(--dark-blue);text-decoration:underline;text-underline-offset:3px;}
+.ins-meta{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#566072;font-weight:600;margin-bottom:6px;}
+.ins-t{display:block;font-size:20px;font-weight:700;color:var(--ink);line-height:1.35;}
+.ins-d{display:block;font-size:15.5px;color:#475569;line-height:1.6;margin-top:6px;}
 
 
 </style>
@@ -2373,7 +2405,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span>Resources &#9662;</span>
       <div class="onav-sub">
         <a href="resources.html">All Resources &amp; Tools</a>
-        <a href="resources.html#blog">Intelligence Series</a>
+        <a href="insights.html">Intelligence Series</a>
       </div>
     </li>
     <li>
@@ -2422,7 +2454,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="symphony.html">Optivus Symphony</a>
   <p class="onav-drw-lbl">Resources</p>
   <a href="resources.html" class="opt-dl">All Resources &amp; Tools</a>
-  <a href="resources.html#blog" class="opt-dl">Intelligence Series</a>
+  <a href="insights.html" class="opt-dl">Intelligence Series</a>
   <p class="onav-drw-lbl">About Dean</p>
   <a href="philosophy.html#about" class="opt-dl">About Dean Reid</a>
   <a href="agency-partners.html" class="opt-dl">Agency Partners</a>
@@ -2459,7 +2491,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="hero-glow-2" aria-hidden="true"></div>
   <div class="dx-inner">
     <div class="hx-copy">
-        <h1><span class="dx-kicker">Calgary &nbsp;&middot;&nbsp; Cochrane &nbsp;&middot;&nbsp; Alberta</span>Fractional CMO in Calgary: <span class="accent">growth leadership for founder-led B2B companies.</span></h1>
+        <p class="dx-kicker">Calgary &nbsp;&middot;&nbsp; Cochrane &nbsp;&middot;&nbsp; Alberta</p>
+        <h1>Fractional CMO in Calgary: <span class="accent">growth leadership for founder-led B2B companies.</span></h1>
         <p class="hero-desc ov-hero-desc">Growing businesses eventually reach a point where marketing needs more than execution. They need an experienced leader to set priorities, guide employees, manage agencies and connect marketing investment to business performance. Optivus provides that leadership to companies in Calgary, Alberta and across Canada.</p>
         
         <div class="hx-ctas"><a class="ov-btn" href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener">Book a Growth Conversation &rarr;</a><a class="ov-btn ghost" href="growth-leadership.html">See How Growth Leadership Works &rarr;</a></div>

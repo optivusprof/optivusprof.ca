@@ -135,7 +135,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    ]
   },
   {
-   "@type": "Organization",
+   "@type": [
+    "Organization",
+    "ProfessionalService"
+   ],
    "@id": "https://www.optivusprof.ca/#optivus",
    "name": "Optivus",
    "url": "https://www.optivusprof.ca/",
@@ -147,7 +150,27 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "founder": {
     "@id": "https://www.optivusprof.ca/#dean-reid"
    },
-   "areaServed": "Canada",
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Calgary"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Alberta"
+    },
+    {
+     "@type": "Country",
+     "name": "Canada"
+    }
+   ],
+   "knowsAbout": [
+    "Fractional CMO",
+    "B2B marketing strategy",
+    "Marketing agency management",
+    "Marketing ROI",
+    "Go-to-market strategy"
+   ],
    "address": {
     "@type": "PostalAddress",
     "addressLocality": "Cochrane",
@@ -2264,6 +2287,15 @@ body{padding-top:68px;}
   .ov-qa td[data-label]::before,.ov-cmp td[data-label]::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#566072;font-weight:600;margin-bottom:2px;}
   .ov-lead{font-size:17px;}
 }
+p.dx-kicker{margin:0 0 16px;}
+.ins-list{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:0;max-width:900px;}
+.ins-list li{border-top:1px solid var(--rule);}
+.ins-list li:last-child{border-bottom:1px solid var(--rule);}
+.ins-list a{display:block;padding:22px 0;text-decoration:none;color:inherit;}
+.ins-list a:hover .ins-t{color:var(--dark-blue);text-decoration:underline;text-underline-offset:3px;}
+.ins-meta{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#566072;font-weight:600;margin-bottom:6px;}
+.ins-t{display:block;font-size:20px;font-weight:700;color:var(--ink);line-height:1.35;}
+.ins-d{display:block;font-size:15.5px;color:#475569;line-height:1.6;margin-top:6px;}
 
 
 </style>
@@ -2286,7 +2318,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span>Resources &#9662;</span>
       <div class="onav-sub">
         <a href="resources.html">All Resources &amp; Tools</a>
-        <a href="resources.html#blog">Intelligence Series</a>
+        <a href="insights.html">Intelligence Series</a>
       </div>
     </li>
     <li>
@@ -2335,7 +2367,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="symphony.html">Optivus Symphony</a>
   <p class="onav-drw-lbl">Resources</p>
   <a href="resources.html" class="opt-dl">All Resources &amp; Tools</a>
-  <a href="resources.html#blog" class="opt-dl">Intelligence Series</a>
+  <a href="insights.html" class="opt-dl">Intelligence Series</a>
   <p class="onav-drw-lbl">About Dean</p>
   <a href="philosophy.html#about" class="opt-dl">About Dean Reid</a>
   <a href="agency-partners.html" class="opt-dl">Agency Partners</a>
@@ -2374,7 +2406,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="dx-inner">
     <div class="hx-top">
       <div class="hx-copy">
-        <h1><span class="dx-kicker">About Dean Reid</span>I've led every facet of marketing and product management. <span class="accent">Now I lead growth as your Fractional CMO.</span></h1>
+        <p class="dx-kicker">About Dean Reid</p>
+        <h1>I've led every facet of marketing and product management. <span class="accent">Now I lead growth as your Fractional CMO.</span></h1>
         <p class="hero-desc ov-hero-desc">For more than 25 years, I've led marketing and product management at VP and Director level in telecommunications and technology, at TELUS, Bell Canada, SMART Technologies, Veriforce, Userful and TEC Canada. That covers every part of the CMO's job: strategy, positioning, brand, demand generation, product management and pricing, communications, and building and leading teams and agencies with significant budgets.</p>
         
         <div class="hx-ctas"><a class="ov-btn" href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener">Book a Growth Conversation &rarr;</a></div>
