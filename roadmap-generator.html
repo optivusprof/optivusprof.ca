@@ -752,12 +752,12 @@ var STEPS = [
     hint: 'This sets the scope and pace of the roadmap.',
     cols: 3,
     opts: [
-      { v:'early',    h:'Under $5M',      d:'Early stage, founder-led' },
-      { v:'growth1',  h:'$5M - $15M',     d:'Scaling, outgrowing founder-led' },
-      { v:'growth2',  h:'$15M - $30M',    d:'Growth stage, building systems' },
-      { v:'mid',      h:'$30M - $60M',    d:'Mid-market, scaling teams' },
-      { v:'upper',    h:'$60M - $100M',   d:'Upper mid-market' },
-      { v:'enterprise',h:'$100M+',        d:'Enterprise' }
+      { v:'early',    h:'Under $2M',      d:'Early stage, founder-led' },
+      { v:'growth1',  h:'$2M - $5M',     d:'Scaling, outgrowing founder-led' },
+      { v:'growth2',  h:'$5M - $10M',    d:'Growth stage, building systems' },
+      { v:'mid',      h:'$10M - $20M',    d:'Scaling teams' },
+      { v:'upper',    h:'$20M - $50M',   d:'Mid-market' },
+      { v:'enterprise',h:'$50M+',        d:'Larger company' }
     ]
   },
   {
@@ -893,7 +893,7 @@ var KPIS = {
   engine:      [['Automation Coverage','% workflows automated'],['Lead Response Time','Average minutes to follow-up'],['Pipeline Consistency','Month-over-month variance']]
 };
 
-var REV_LBL   = {early:'Under $5M',growth1:'$5M-$15M',growth2:'$15M-$30M',mid:'$30M-$60M',upper:'$60M-$100M',enterprise:'$100M+'};
+var REV_LBL   = {early:'Under $2M',growth1:'$2M-$5M',growth2:'$5M-$10M',mid:'$10M-$20M',upper:'$20M-$50M',enterprise:'$50M+'};
 var SIT_LBL   = {none:'Building from scratch',disconnected:'Disconnected from sales',underperform:'Underperforming rebuild',rebuilding:'Post-change rebuild',expansion:'New market entry',interim:'Interim CMO coverage'};
 var CHAL_LBL  = {leads:'Not enough leads',quality:'Poor lead quality',strategy:'No GTM strategy',positioning:'Positioning not working',roi:'Cannot prove ROI',alignment:'Sales-marketing misaligned'};
 var TEAM_LBL  = {none:'No dedicated marketing',one:'One person',small:'Small team (2-3)',team:'Established team (4+)'};
