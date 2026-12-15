@@ -33,8 +33,13 @@ All articles are written by Dean Reid. Statistics link to their original sources
 - [Fractional CMO Cost in Canada](https://www.optivusprof.ca/fractional-cmo-cost-canada.html): Retainer ranges, what drives the price, and cost comparisons with a full-time CMO and an agency.
 - [Fractional CMO vs. Full-Time CMO](https://www.optivusprof.ca/fractional-cmo-vs-full-time.html): A 14-factor comparison of when each model makes sense.
 
+- [Fractional CMO vs. Marketing Agency](https://www.optivusprof.ca/fractional-cmo-vs-agency.html): An agency does marketing work. A fractional CMO decides what work is worth doing, picks the agencies and holds them to account. Most companies with $2M to $10M in revenue need both.
+- [Fractional CMO vs. Marketing Consultant](https://www.optivusprof.ca/fractional-cmo-vs-consultant.html): A consultant advises on a project and leaves. A fractional CMO joins the leadership team part-time, builds the plan and runs it.
+- [Sample Growth Discovery Readout](https://www.optivusprof.ca/sample-growth-discovery-readout.html): A fictional, illustrative example of the readout a Growth Discovery produces.
+
 ## Free tools
 
+- [Marketing Agency Scorecard](https://www.optivusprof.ca/agency-scorecard.html): Rates each marketing agency on five questions (goals, delivery, budget, business results, early warnings) and gives a keep, fix or replace verdict.
 - [Revenue Engine Audit](https://www.optivusprof.ca/revenue-engine-audit.html): Scores a go-to-market engine on 10 dimensions and ranks the three biggest revenue leaks.
 - [30-60-90 Day Roadmap Generator](https://www.optivusprof.ca/roadmap-generator.html): Builds a printable first-90-days marketing plan from five inputs.
 - [Marketing Channel Diagnostic](https://www.optivusprof.ca/marketing-channel-diagnostic.html): Prioritized cross-channel fixes for an underperforming channel and tactic.
