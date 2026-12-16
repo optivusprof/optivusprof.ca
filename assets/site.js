@@ -93,7 +93,7 @@
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var email = form.email.value.trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { form.email.focus(); form.email.style.borderColor = "#40E0D0"; return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { form.email.focus(); form.email.style.borderColor = "#10B981"; return; }
       var btn = form.querySelector("button"); btn.disabled = true; btn.textContent = "Sending...";
       var data = {
         _subject: "[Optivus lead] Newsletter: " + email,
@@ -128,7 +128,7 @@
       req.catch(function () {
         btn.disabled = false; btn.textContent = "Subscribe";
         var m = form.querySelector(".rlb-err") || document.createElement("small");
-        m.className = "rlb-err"; m.style.color = "#40E0D0";
+        m.className = "rlb-err"; m.style.color = "#10B981";
         m.innerHTML = 'That did not go through. Email <a href="mailto:dean.reid@optivusprof.ca?subject=Subscribe%20to%20the%20Optivus%20Newsletter" style="color:inherit">dean.reid@optivusprof.ca</a> and I will add you.';
         form.appendChild(m);
       });
@@ -156,6 +156,11 @@
 (function () {
   var BOOKING_URL = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0vwcmmCRjR0JZoEVRIWoZq0R1xyJqWu90X9AHkEg8M-2rTOXRbfgdyETWvncK4DjOvUsf9_0EJ?gv=true";
   var SHORT_URL_MATCH = "calendar.app.google";
+  // Qualifying step: a short form shows before the calendar. Answers go to the "spark leads" Apps Script
+  // (type "booking_request") and are emailed to Dean through FormSubmit. Set ASK_FIRST to false to turn it off.
+  var ASK_FIRST = true;
+  var LEADS_URL = "https://script.google.com/macros/s/AKfycbxtKEagOwZqv6qh88WH_kPB8gI7PMbtdR-yBliC4v1qmgCF_hWyqLcHF8oJci-Zlzohtw/exec";
+  var EMAIL_URL = "https://formsubmit.co/ajax/dean.reid@optivusprof.ca";
   var overlay, frame, closeBtn, lastFocus;
 
   var css = ""
@@ -165,14 +170,27 @@
     + "#optivus-book .ob-bar{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 20px;background:#fff;border-bottom:1px solid #E2E8F0;flex-shrink:0;}"
     + "#optivus-book .ob-title{font:700 15px/1.2 Inter,system-ui,sans-serif;color:#0F172A;margin-right:auto;}"
     + "#optivus-book .ob-new{font:600 13px/1 Inter,system-ui,sans-serif;color:#0F766E;text-decoration:underline;white-space:nowrap;}"
-    + "#optivus-book .ob-close{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border:2px solid #40E0D0;border-radius:50%;background:#fff;color:#0F172A;font:700 18px/1 Inter,system-ui,sans-serif;cursor:pointer;flex-shrink:0;}"
-    + "#optivus-book .ob-close:hover{background:#40E0D0;}"
+    + "#optivus-book .ob-close{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border:2px solid #10B981;border-radius:50%;background:#fff;color:#0F172A;font:700 18px/1 Inter,system-ui,sans-serif;cursor:pointer;flex-shrink:0;}"
+    + "#optivus-book .ob-close:hover{background:#10B981;}"
     + "#optivus-book .ob-close:focus-visible,#optivus-book .ob-new:focus-visible{outline:3px solid #0F172A;outline-offset:2px;}"
     + "#optivus-book .ob-body{position:relative;flex:1;background:#fff;}"
     + "#optivus-book .ob-load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:500 14px Inter,system-ui,sans-serif;color:#475569;}"
     + "#optivus-book iframe{position:relative;width:100%;height:100%;border:0;background:#fff;display:block;}"
     + "body.ob-lock{overflow:hidden;}"
-    + "@media (max-width:640px){#optivus-book{padding:0;}#optivus-book .ob-panel{max-width:none;height:100%;border-radius:0;}}";
+    + "#optivus-book .ob-q{position:absolute;inset:0;overflow:auto;padding:28px 32px;font:400 15px/1.5 Inter,system-ui,sans-serif;color:#0F172A;}"
+    + "#optivus-book .ob-q h3{font:700 22px/1.25 Inter,system-ui,sans-serif;margin:0 0 6px;}"
+    + "#optivus-book .ob-q p.ob-sub{margin:0 0 20px;color:#475569;}"
+    + "#optivus-book .ob-q form{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;max-width:760px;}"
+    + "#optivus-book .ob-q label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:13px;}"
+    + "#optivus-book .ob-q label.full{grid-column:1/-1;}"
+    + "#optivus-book .ob-q input,#optivus-book .ob-q select,#optivus-book .ob-q textarea{font:400 15px Inter,system-ui,sans-serif;padding:11px 12px;border:1px solid #CBD5E1;border-radius:8px;background:#fff;color:#0F172A;}"
+    + "#optivus-book .ob-q textarea{min-height:84px;resize:vertical;}"
+    + "#optivus-book .ob-q .ob-go{grid-column:1/-1;justify-self:start;font:700 14px Inter,system-ui,sans-serif;padding:13px 22px;border:0;border-radius:999px;background:#10B981;color:#fff;cursor:pointer;}"
+    + "#optivus-book .ob-q .ob-go:hover{background:#065F46;}"
+    + "#optivus-book .ob-q .ob-fine{grid-column:1/-1;font-size:12px;color:#64748B;margin:0;}"
+    + "#optivus-book .ob-q .ob-skip{color:#0F766E;text-decoration:underline;background:none;border:0;padding:0;font:inherit;cursor:pointer;}"
+    + "#optivus-book .ob-q .ob-err{color:#B91C1C;font-weight:600;}"
+    + "@media (max-width:640px){#optivus-book{padding:0;}#optivus-book .ob-panel{max-width:none;height:100%;border-radius:0;}#optivus-book .ob-q{padding:20px;}#optivus-book .ob-q form{grid-template-columns:1fr;}}";
 
   function build() {
     if (overlay) return;
@@ -197,7 +215,7 @@
       if (!overlay.classList.contains("open")) return;
       if (e.key === "Escape") { e.preventDefault(); close(); }
       if (e.key === "Tab") {  // keep keyboard focus inside the pop-up
-        var f = overlay.querySelectorAll("a[href],button,iframe");
+        var f = overlay.querySelectorAll("a[href],button,iframe,input:not([tabindex='-1']),select,textarea");
         var first = f[0], last = f[f.length - 1];
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
@@ -205,9 +223,89 @@
     });
   }
 
+  function asked() { try { return sessionStorage.getItem("ob_asked") === "1"; } catch (e) { return false; } }
+  function markAsked() { try { sessionStorage.setItem("ob_asked", "1"); } catch (e) {} }
+
+  function showQuestions() {
+    var body = overlay.querySelector(".ob-body");
+    if (body.querySelector(".ob-q")) return;
+    overlay.querySelector(".ob-new").style.display = "none";
+    var l = body.querySelector(".ob-load"); if (l) l.style.display = "none";
+    var q = document.createElement("div"); q.className = "ob-q";
+    q.innerHTML =
+      '<h3>A few quick questions first</h3>'
+      + '<p class="ob-sub">So the call is useful from the first minute. Takes about a minute, then you pick a time.</p>'
+      + '<form novalidate>'
+      + '<label>Your name<input name="name" autocomplete="name" required></label>'
+      + '<label>Work email<input name="email" type="email" autocomplete="email" required></label>'
+      + '<label>Company<input name="company" autocomplete="organization" required></label>'
+      + '<label>Company website<input name="site" autocomplete="url" placeholder="example.com"></label>'
+      + '<label>Annual revenue<select name="revenue" required><option value="">Choose one</option><option>Under $2M</option><option>$2M to $5M</option><option>$5M to $10M</option><option>Over $10M</option></select></label>'
+      + '<label>Monthly marketing spend, including agencies<select name="spend"><option value="">Choose one</option><option>Under $5K</option><option>$5K to $15K</option><option>$15K to $50K</option><option>Over $50K</option><option>Not sure</option></select></label>'
+      + '<label class="full">What is the biggest thing holding growth back?<textarea name="problem"></textarea></label>'
+      + '<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">'
+      + '<button type="submit" class="ob-go">Continue to the calendar &rarr;</button>'
+      + '<p class="ob-fine">Dean reads every answer before the call. Your details are used only to prepare for it. <a href="privacy-policy.html" target="_blank" rel="noopener">Privacy</a>. Already spoken with Dean? <button type="button" class="ob-skip">Go straight to the calendar</button>.</p>'
+      + '</form>';
+    body.appendChild(q);
+    var form = q.querySelector("form");
+    q.querySelector(".ob-skip").addEventListener("click", function () { markAsked(); showCalendar(); });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var bad = null;
+      ["name", "email", "company", "revenue"].forEach(function (k) {
+        var el = form[k]; var v = (el.value || "").trim();
+        var ok = v && (k !== "email" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+        el.style.borderColor = ok ? "" : "#B91C1C"; if (!ok && !bad) bad = el;
+      });
+      if (bad) { bad.focus(); return; }
+      var d = {
+        type: "booking_request", name: form.name.value.trim(), email: form.email.value.trim(),
+        company: form.company.value.trim(), companyWebsite: form.site.value.trim(),
+        revenue: form.revenue.value, marketingSpend: form.spend.value, problem: form.problem.value.trim(),
+        page: location.href, submittedAt: new Date().toISOString(), website: form.website.value
+      };
+      try { fetch(LEADS_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(d) }); } catch (err) {}
+      try {
+        fetch(EMAIL_URL, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ _subject: "[Optivus lead] Growth Conversation request: " + d.company + " (" + d.revenue + ")",
+            _template: "table", _captcha: "false", _replyto: d.email, name: d.name, email: d.email, company: d.company,
+            company_website: d.companyWebsite, revenue: d.revenue, monthly_marketing_spend: d.marketingSpend,
+            biggest_problem: d.problem, page: d.page, _honey: d.website }) });
+      } catch (err) {}
+      try { (window.dataLayer = window.dataLayer || []).push({ event: "booking_form_submit", revenue_band: d.revenue }); } catch (err) {}
+      markAsked(); showCalendar();
+    });
+    var first = form.querySelector("input"); if (first) first.focus();
+  }
+
+  function showCalendar() {
+    var body = overlay.querySelector(".ob-body");
+    var q = body.querySelector(".ob-q"); if (q) q.parentNode.removeChild(q);
+    overlay.querySelector(".ob-new").style.display = "";
+    if (!frame) {
+      var l = body.querySelector(".ob-load"); if (l) l.style.display = "";
+      frame = document.createElement("iframe");
+      frame.src = BOOKING_URL;
+      frame.title = "Book a call with Dean Reid";
+      frame.setAttribute("allow", "payment");
+      frame.addEventListener("load", function () {
+        var l2 = overlay.querySelector(".ob-load"); if (l2) l2.style.display = "none";
+      });
+      body.appendChild(frame);
+    }
+  }
+
   function open(trigger) {
     build();
     lastFocus = trigger || document.activeElement;
+    if (ASK_FIRST && !asked()) {
+      showQuestions();
+      overlay.classList.add("open");
+      document.body.classList.add("ob-lock");
+      try { if (window.dataLayer) window.dataLayer.push({ event: "booking_modal_open" }); } catch (e) {}
+      return;
+    }
     if (!frame) {  // load Google's booking page once, on first open
       frame = document.createElement("iframe");
       frame.src = BOOKING_URL;
@@ -252,7 +350,7 @@
     a.setAttribute("data-optivus-book", "1");
     if (a.textContent === "Book a Call" && t && t.tagName === "SCRIPT") a.id = "onav-cta";                 // nav button (styled by page CSS)
     else if (a.textContent === "Book a Discovery Call" && t && t.tagName === "SCRIPT") a.id = "onav-drw-cta"; // mobile drawer button
-    else a.style.cssText = "display:inline-flex;align-items:center;padding:12px 22px;border-radius:999px;font:700 14px Inter,system-ui,sans-serif;text-decoration:none;color:#0F1A24;background:" + (opts.color || "#40E0D0") + ";";
+    else a.style.cssText = "display:inline-flex;align-items:center;padding:12px 22px;border-radius:999px;font:700 14px Inter,system-ui,sans-serif;text-decoration:none;color:#0F1A24;background:" + (opts.color || "#10B981") + ";";
     if (!t) return;
     if (t.tagName === "SCRIPT" && t.parentNode) t.parentNode.insertBefore(a, t); else t.appendChild(a);
   }
