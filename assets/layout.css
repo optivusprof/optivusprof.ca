@@ -1,8 +1,8 @@
 /* Optivus shared layout, loaded last on every page.
    One content edge, one hero style and one breadcrumb position across all page designs.
-   The content edge matches the main page design: a 1100px column, at least 20px from the screen edge. */
+   The content edge matches the main page design: a 1280px column, at least 20px from the screen edge. */
 
-:root { --ov-g: max(clamp(20px, 5vw, 80px), calc((100vw - 1100px) / 2)); }
+:root { --ov-g: max(clamp(20px, 5vw, 80px), calc((100vw - 1280px) / 2)); }
 html, body { overflow-x: clip; }
 body { margin: 0; }
 
@@ -35,7 +35,7 @@ body { margin: 0; }
 
 /* Hero inner wrappers: line up with the content edge instead of centring a narrow column */
 .art-hero-inner, .sc-hero-inner, .rg-inner, .diag-hero-inner, .res-hero-inner {
-  max-width: 1100px !important; margin: 0 !important;
+  max-width: 1280px !important; margin: 0 !important;
   padding-left: 0 !important; padding-right: 0 !important;
 }
 
@@ -74,7 +74,7 @@ body { margin: 0; }
 
 /* ---------- Main page design: header and body sections on the same edge ---------- */
 #hero.dx-hero { padding-left: var(--ov-g) !important; padding-right: var(--ov-g) !important; }
-#hero.dx-hero .dx-inner { max-width: 1100px !important; margin: 0 !important; }
+#hero.dx-hero .dx-inner { max-width: 1280px !important; margin: 0 !important; }
 .ov-sec { padding-left: 0 !important; padding-right: 0 !important; }
 .ov-sec > .ov-in { max-width: none !important; margin: 0 !important;
   padding-left: var(--ov-g) !important; padding-right: var(--ov-g) !important; box-sizing: border-box !important; }
@@ -90,7 +90,7 @@ body { margin: 0; }
 }
 
 /* ---------- Page-specific clean-ups ---------- */
-#empty-state { max-width: 1100px; margin: 24px auto 0 !important; box-sizing: border-box; }
+#empty-state { max-width: 1280px; margin: 24px auto 0 !important; box-sizing: border-box; }
 
 /* ---------- Phones and small tablets ---------- */
 @media (max-width: 760px) {
@@ -130,3 +130,12 @@ body { margin: 0; }
 .smp-fig a:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(15,23,42,.14)}
 .smp-fig img{display:block;width:100%;height:auto}
 .smp-fig figcaption{font-size:14px;color:#475569;margin-top:10px;line-height:1.45}
+
+/* Wider column + aligned menu (2026-12-17): content column is 1280px; the menu's logo and button line up with it. */
+.ov-in, .dx-inner, .dx-sec-inner, .sec-inner, .res-hero-inner, .geo-faq, .marquee-title, .jump-nav { max-width: 1280px !important; }
+.geo-wrap { max-width: none !important; padding-left: var(--ov-g) !important; padding-right: var(--ov-g) !important; }
+#onav-bar { background: #0F172A !important; }
+@media (min-width: 1281px) { #onav-bar { padding-left: var(--ov-g) !important; padding-right: var(--ov-g) !important; } }
+@media (max-width: 1000px) { #onav-bar { padding-left: var(--ov-g) !important; padding-right: var(--ov-g) !important; } }
+@media (max-width: 400px) { #gcal-nav-btn a { padding-left: 12px !important; padding-right: 12px !important; font-size: 12px !important; } #onav-hbg { margin-right: 6px !important; } }
+.hx-note { max-width: 680px !important; }
