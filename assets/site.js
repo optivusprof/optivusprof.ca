@@ -234,7 +234,7 @@
     var q = document.createElement("div"); q.className = "ob-q";
     q.innerHTML =
       '<h3>A few quick questions first</h3>'
-      + '<p class="ob-sub">So the call is useful from the first minute. Takes about a minute, then you pick a time.</p>'
+      + '<p class="ob-sub">So the call is useful from the first minute. Takes about a minute, then you pick a time. Dean replies to every request within one business day.</p>'
       + '<form novalidate>'
       + '<label>Your name<input name="name" autocomplete="name" required></label>'
       + '<label>Work email<input name="email" type="email" autocomplete="email" required></label>'
@@ -242,6 +242,7 @@
       + '<label>Company website<input name="site" autocomplete="url" placeholder="example.com"></label>'
       + '<label>Annual revenue<select name="revenue" required><option value="">Choose one</option><option>Under $2M</option><option>$2M to $5M</option><option>$5M to $10M</option><option>Over $10M</option></select></label>'
       + '<label>Monthly marketing spend, including agencies<select name="spend"><option value="">Choose one</option><option>Under $5K</option><option>$5K to $15K</option><option>$15K to $50K</option><option>Over $50K</option><option>Not sure</option></select></label>'
+      + '<label class="full">How did you hear about Optivus?<select name="heard"><option value="">Choose one</option><option>Google or another search engine</option><option>An AI assistant (ChatGPT, Claude, Gemini, Copilot)</option><option>LinkedIn</option><option>Referral from someone I know</option><option>An agency partner</option><option>Other</option></select></label>'
       + '<label class="full">What is the biggest thing holding growth back?<textarea name="problem"></textarea></label>'
       + '<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">'
       + '<button type="submit" class="ob-go">Continue to the calendar &rarr;</button>'
@@ -262,7 +263,7 @@
       var d = {
         type: "booking_request", name: form.name.value.trim(), email: form.email.value.trim(),
         company: form.company.value.trim(), companyWebsite: form.site.value.trim(),
-        revenue: form.revenue.value, marketingSpend: form.spend.value, problem: form.problem.value.trim(),
+        revenue: form.revenue.value, marketingSpend: form.spend.value, problem: form.problem.value.trim(), heard: form.heard.value,
         page: location.href, submittedAt: new Date().toISOString(), website: form.website.value
       };
       try { fetch(LEADS_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(d) }); } catch (err) {}
@@ -271,9 +272,9 @@
           body: JSON.stringify({ _subject: "[Optivus lead] Growth Conversation request: " + d.company + " (" + d.revenue + ")",
             _template: "table", _captcha: "false", _replyto: d.email, name: d.name, email: d.email, company: d.company,
             company_website: d.companyWebsite, revenue: d.revenue, monthly_marketing_spend: d.marketingSpend,
-            biggest_problem: d.problem, page: d.page, _honey: d.website }) });
+            biggest_problem: d.problem, heard_about_us: d.heard, page: d.page, _honey: d.website }) });
       } catch (err) {}
-      try { (window.dataLayer = window.dataLayer || []).push({ event: "booking_form_submit", revenue_band: d.revenue }); } catch (err) {}
+      try { (window.dataLayer = window.dataLayer || []).push({ event: "booking_form_submit", revenue_band: d.revenue, lead_source: d.heard }); } catch (err) {}
       markAsked(); showCalendar();
     });
     var first = form.querySelector("input"); if (first) first.focus();
