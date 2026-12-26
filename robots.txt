@@ -1,4 +1,6 @@
+# Content use: search results, AI answers and AI training are all welcome
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # AI assistants and AI search crawlers: explicitly welcome (GEO)
@@ -14,6 +16,7 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: Bingbot
 User-agent: CCBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # Block internal tools from indexing (optional)
