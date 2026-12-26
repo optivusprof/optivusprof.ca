@@ -203,13 +203,15 @@
     overlay.innerHTML =
       '<div class="ob-panel">'
       + '<div class="ob-bar"><span class="ob-title">Book a call with Dean Reid</span>'
-      + '<a class="ob-new" href="' + BOOKING_URL + '" target="_blank" rel="noopener">Open in a new tab</a>'
+      + '<a class="ob-new ob-req" href="contact.html#request">Send a request instead</a>'
+      + '<a class="ob-new ob-tab" href="' + BOOKING_URL + '" target="_blank" rel="noopener">Open in a new tab</a>'
       + '<button type="button" class="ob-close" aria-label="Close booking calendar">&#x2715;</button></div>'
       + '<div class="ob-body"><div class="ob-load">Loading calendar&hellip;</div></div>'
       + '</div>';
     document.body.appendChild(overlay);
     closeBtn = overlay.querySelector(".ob-close");
     closeBtn.addEventListener("click", close);
+    overlay.addEventListener("click", function (e) { if (e.target.classList && e.target.classList.contains("ob-req")) close(); });
     overlay.addEventListener("mousedown", function (e) { if (e.target === overlay) close(); });
     document.addEventListener("keydown", function (e) {
       if (!overlay.classList.contains("open")) return;
@@ -229,7 +231,7 @@
   function showQuestions() {
     var body = overlay.querySelector(".ob-body");
     if (body.querySelector(".ob-q")) return;
-    overlay.querySelector(".ob-new").style.display = "none";
+    overlay.querySelectorAll(".ob-new").forEach(function (x) { x.style.display = "none"; });
     var l = body.querySelector(".ob-load"); if (l) l.style.display = "none";
     var q = document.createElement("div"); q.className = "ob-q";
     q.innerHTML =
@@ -246,7 +248,7 @@
       + '<label class="full">What is the biggest thing holding growth back?<textarea name="problem"></textarea></label>'
       + '<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">'
       + '<button type="submit" class="ob-go">Continue to the calendar &rarr;</button>'
-      + '<p class="ob-fine">Dean reads every answer before the call. Your details are used only to prepare for it. <a href="privacy-policy.html" target="_blank" rel="noopener">Privacy</a>. Already spoken with Dean? <button type="button" class="ob-skip">Go straight to the calendar</button>.</p>'
+      + '<p class="ob-fine">Dean reads every answer before the call. Your details are used only to prepare for it. <a href="privacy-policy.html" target="_blank" rel="noopener">Privacy</a>. Rather not use the calendar? <a href="contact.html#request" class="ob-req">Send a request instead</a>. Already spoken with Dean? <button type="button" class="ob-skip">Go straight to the calendar</button>.</p>'
       + '</form>';
     body.appendChild(q);
     var form = q.querySelector("form");
@@ -283,7 +285,7 @@
   function showCalendar() {
     var body = overlay.querySelector(".ob-body");
     var q = body.querySelector(".ob-q"); if (q) q.parentNode.removeChild(q);
-    overlay.querySelector(".ob-new").style.display = "";
+    overlay.querySelectorAll(".ob-new").forEach(function (x) { x.style.display = ""; });
     if (!frame) {
       var l = body.querySelector(".ob-load"); if (l) l.style.display = "";
       frame = document.createElement("iframe");
@@ -358,4 +360,57 @@
   window.calendar = window.calendar || {};
   window.calendar.schedulingButton = { load: loadButton };
   window.optivusBook = open;  // any custom button can call optivusBook()
+})();
+
+
+/* ==========================================================================
+   REQUEST FORM (contact.html#request)
+   A plain form with no CAPTCHA and no embedded calendar. Spam control is a hidden
+   field plus FormSubmit's own filtering. Goes to the same places as the booking
+   questions: Dean's email and the "spark leads" sheet (type "booking_request").
+   Without JavaScript the form posts straight to FormSubmit.
+   ========================================================================== */
+(function () {
+  function mount() {
+    var form = document.getElementById("request-form");
+    if (!form) return;
+    form.addEventListener("submit", function (e) {
+      if (!form.checkValidity()) return;  // the browser shows which field needs attention
+      e.preventDefault();
+      var btn = form.querySelector("button[type=submit]"), msg = document.getElementById("request-status");
+      var v = function (n) { return form.elements[n] ? form.elements[n].value.trim() : ""; };
+      btn.disabled = true; btn.textContent = "Sending..."; msg.textContent = "";
+      fetch("https://formsubmit.co/ajax/dean.reid@optivusprof.ca", {
+        method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ _subject: "[Optivus lead] Growth Conversation request: " + v("company") + " (" + v("revenue") + ")",
+          _template: "table", _captcha: "false", _replyto: v("email"), _honey: v("_honey"), name: v("name"), email: v("email"),
+          company: v("company"), revenue: v("revenue"), biggest_problem: v("problem"), preferred_times: v("preferred_times"), page: location.href })
+      }).then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) !== "true") throw new Error("not sent"); }); })
+        .then(function () {
+          try {
+            fetch("https://script.google.com/macros/s/AKfycbxtKEagOwZqv6qh88WH_kPB8gI7PMbtdR-yBliC4v1qmgCF_hWyqLcHF8oJci-Zlzohtw/exec", {
+              method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify({ type: "booking_request", name: v("name"), email: v("email"), company: v("company"), revenue: v("revenue"),
+                problem: v("problem") + (v("preferred_times") ? " | Preferred times: " + v("preferred_times") : ""),
+                heard: "", page: location.href, submittedAt: new Date().toISOString(), website: v("_honey") }) }).catch(function () {});
+          } catch (err) {}
+          try { (window.dataLayer = window.dataLayer || []).push({ event: "request_form_submit", revenue_band: v("revenue") }); } catch (err) {}
+          form.innerHTML = '<p class="rq-ok" role="status" tabindex="-1"><strong>Request sent.</strong> Dean will reply within one business day to confirm a time.</p>';
+          form.firstChild.focus();
+        })
+        .catch(function () {
+          btn.disabled = false; btn.textContent = "Send Request";
+          msg.innerHTML = 'That did not go through. Please try again, email <a href="mailto:dean.reid@optivusprof.ca">dean.reid@optivusprof.ca</a> or call 403-479-6790.';
+        });
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();
+})();
+
+/* ---- Quick Answers chat, on the key buying pages only. Add or remove page names here. */
+(function () {
+  var PAGES = ["", "index", "growth-discovery", "growth-leadership", "contact", "two-week-marketing-diagnostic", "month-to-month-marketing-leadership"];
+  var page = location.pathname.split("/").pop().replace(/\.html$/, "");
+  if (location.pathname.indexOf("/spark/") > -1 || PAGES.indexOf(page) === -1) return;
+  var s = document.createElement("script"); s.src = "assets/ask.js"; s.async = true; document.head.appendChild(s);
 })();
