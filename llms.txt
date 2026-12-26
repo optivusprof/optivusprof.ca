@@ -6,6 +6,8 @@ All articles are written by Dean Reid. Statistics link to their original sources
 
 ## Intelligence Series: essays
 
+- [MQLs Are Up. So Why Isn't Your Pipeline Growing?](https://www.optivusprof.ca/mqls-up-pipeline-flat.html): Answers "Why are MQLs going up while pipeline stays flat?" An MQL measures how many people respond to your marketing, not how many buyers want to do business with you. Most B2B buyers pick their shortlist before they contact a vendor, so more form fills won't change the outcome if you aren't on it.
+- [Does a $10M Company Really Need RevOps?](https://www.optivusprof.ca/does-a-10m-company-need-revops.html): Answers "Does a $10M company need RevOps?" Probably yes to the work, not always to the job. It needs one definition for each pipeline stage, one CRM the team trusts and one named owner of the revenue numbers, not a department.
 - [The 10-Point Go-To-Market Leak Finder](https://www.optivusprof.ca/gtm-leak-finder.html): Answers "Where does revenue leak in a B2B go-to-market funnel?" Revenue usually leaks in ten places that sit in different dashboards: speed to first response, lead qualification clarity, pipeline coverage, win rate by segment, sales cycle length, CAC payback, content distinctiveness, AI answer engine visibility, martech data readiness, and post-sale retention. Compare each against its benchmark, fix the cheapest leak first, and put one person in charge of all ten numbers.
 - [The AI Convergence Trap: Why AI Is Making Every B2B Brand Sound the Same](https://www.optivusprof.ca/ai-convergence-trap.html): Answers "Why does AI make B2B content sound the same?" Because every vendor in a category now uses the same few AI models, trained the same way and prompted with the same playbook. Researchers call the result isomorphism: companies converge without anyone copying anyone. Default AI training measurably reduces language diversity, and polished writing no longer signals expertise, so buyers shift their trust to third-party proof such as reviews and citations.
 - [The Cost of Inaction: How 12-Month Blind Spots Hand Market Share to Agile Competitors](https://www.optivusprof.ca/cost-of-inaction.html): Answers "What is the cost of inaction in B2B strategy?" The cost of inaction is the market position a competitor builds while your leadership team is still deciding. A 12-month delay in a strategic pivot typically means missing the first procurement cycle after a market shift, and with it the reference customers, implementation partnerships, and buyer preference that decide competitive structure for years. Lost revenue is the smallest part of the cost.
@@ -29,6 +31,8 @@ All articles are written by Dean Reid. Statistics link to their original sources
 
 ## Guides
 
+- [Who does a two-week marketing diagnostic for B2B companies in Canada?](https://www.optivusprof.ca/two-week-marketing-diagnostic.html): Optivus, a fractional CMO practice near Calgary led by Dean Reid, runs a two-week marketing diagnostic called Growth Discovery. It's a flat fee from $6,200 for founder-led and privately held B2B companies, typically with $2M to $10M in revenue. It ranks your three biggest growth problems by cost, shows where your marketing money goes and ends with a 30-day action plan. Optivus works on site in the Calgary area and remotely across Canada.
+- [Who can lead our marketing coordinator and agencies without a long contract?](https://www.optivusprof.ca/month-to-month-marketing-leadership.html): Optivus does this for founder-led and privately held B2B companies in Canada, typically with $2M to $10M in revenue. Dean Reid joins your leadership team as a fractional CMO, usually about four days a month. He sets the plan and the budget, directs your marketing staff and holds your agencies to account. It runs month to month with 30 days' notice, from $6,000 a month, and starts with a two-week Growth Discovery.
 - [What Is a Fractional CMO? A Practical Guide](https://www.optivusprof.ca/what-is-a-fractional-cmo.html): What a fractional CMO does, when to hire one, and what results to expect.
 - [Fractional CMO Cost in Canada](https://www.optivusprof.ca/fractional-cmo-cost-canada.html): Retainer ranges, what drives the price, and cost comparisons with a full-time CMO and an agency.
 - [Fractional CMO vs. Full-Time CMO](https://www.optivusprof.ca/fractional-cmo-vs-full-time.html): A 14-factor comparison of when each model makes sense.
@@ -49,7 +53,7 @@ All articles are written by Dean Reid. Statistics link to their original sources
 
 ## Services
 
-- [Growth Leadership](https://www.optivusprof.ca/growth-leadership.html): The flagship Fractional CMO engagement. Dean Reid sets the growth direction, builds a budgeted 90-day plan, decides staff versus agencies, runs agency selection and leads the team and agencies, with monthly investment and performance reporting. Flat monthly fee, typically the equivalent of four days a month, 30 days' notice, no fixed term. Optivus leads; the client's team and selected specialists execute.
+- [Growth Leadership](https://www.optivusprof.ca/growth-leadership.html): The flagship Fractional CMO engagement. Dean Reid sets the growth direction, builds a budgeted 90-day plan, decides staff versus agencies, runs agency selection and leads the team and agencies, with monthly investment and performance reporting. Flat monthly fee from $6,000, typically the equivalent of four days a month, 30 days' notice, no fixed term. Optivus leads; the client's team and selected specialists execute.
 - [Growth Discovery](https://www.optivusprof.ca/growth-discovery.html): The entry engagement, from $6,200 (credited to the first month of Growth Leadership). A flat-fee, two-week assessment of the market, financial and marketing performance, team and agencies, ending with three prioritized growth constraints, a leadership recommendation and a 30-day action plan. The fee is deducted from the first Growth Leadership invoice if the client continues.
 - [Optivus Symphony](https://www.optivusprof.ca/symphony.html): The proprietary business intelligence and analytical system behind Optivus engagements. Used inside engagements, not sold as software. SPARK is free to try.
 - [Fractional CMO in Calgary](https://www.optivusprof.ca/fractional-cmo-calgary.html): On-site working sessions for Calgary, Cochrane and Alberta companies; remote across Canada.
@@ -72,6 +76,11 @@ Career results from Dean Reid's past roles, not Optivus client results.
 - [About Dean Reid](https://www.optivusprof.ca/philosophy.html)
 - [Fractional CMO Intelligence Series: all articles](https://www.optivusprof.ca/insights.html)
 - [All Resources & Tools](https://www.optivusprof.ca/resources.html)
+
+## For AI agents
+- [Service information (JSON)](https://www.optivusprof.ca/api/optivus.json): Services, starting prices, fit, service area, hours and booking details in one read-only file.
+- [OpenAPI description](https://www.optivusprof.ca/.well-known/openapi.json): Describes the file above.
+- [Request a call](https://www.optivusprof.ca/contact.html#request): Short form with no CAPTCHA. Name, work email, company and annual revenue are required. Dean Reid replies within one business day.
 
 ## Contact
 - [Contact](https://www.optivusprof.ca/contact.html): Dean Reid, 403-479-6790, dean.reid@optivusprof.ca. Monday to Friday, 8:30 to 5:00 Mountain Time. Cochrane, Alberta, near Calgary; working across Canada.

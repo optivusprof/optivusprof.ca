@@ -61,7 +61,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "url": "https://www.optivusprof.ca/contact.html",
    "name": "Contact Optivus",
    "inLanguage": "en-CA",
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-26",
    "about": {
     "@id": "https://www.optivusprof.ca/#optivus"
    }
@@ -2297,9 +2297,45 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p class="dx-kicker">Contact</p>
 <h1>Talk to <span class="accent">Dean Reid.</span></h1>
 <p class="hero-desc ov-hero-desc">The fastest way to start is a 30-minute Growth Conversation. No pitch: we talk about your business, your goals and your team, and you leave knowing whether a fractional CMO is the right next step. Dean replies to every message within one business day.</p>
-<div class="hx-ctas"><a class="ov-btn" href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener">Book a Growth Conversation &rarr;</a><a class="ov-btn ghost" href="mailto:dean.reid@optivusprof.ca">Email Dean &rarr;</a></div>
+<div class="hx-ctas"><a class="ov-btn" href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener">Book a Growth Conversation &rarr;</a><a class="ov-btn ghost" href="#request">Send a Request &rarr;</a></div>
 </div></div>
 </header>
+<section class="ov-sec alt" id="request" aria-labelledby="request-h" style="scroll-margin-top:68px"><div class="ov-in">
+<style>
+.rq{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;max-width:820px;margin-top:26px}
+.rq label{display:flex;flex-direction:column;gap:7px;font-weight:600;font-size:15px;color:var(--ink)}
+.rq .full{grid-column:1/-1}
+.rq label b{font-weight:600}
+.rq label span{font-weight:400;color:#475569}
+.rq input,.rq select,.rq textarea{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;border:1px solid #94A3B8;border-radius:8px;background:#fff;color:#0F172A;width:100%;box-sizing:border-box}
+.rq textarea{min-height:110px;resize:vertical}
+.rq input:focus-visible,.rq select:focus-visible,.rq textarea:focus-visible{outline:3px solid #10B981;outline-offset:1px}
+.rq button{justify-self:start;cursor:pointer;font-family:inherit}
+.rq small{font-size:13.5px;line-height:1.6;color:#475569}
+.rq #request-status{color:#B91C1C;font-weight:600;margin:0}
+.rq #request-status:empty{display:none}
+.rq .rq-ok{grid-column:1/-1;margin:0;padding:20px 24px;border-left:4px solid #10B981;background:#fff;font-size:17px;color:#0F172A;outline:none}
+.rq .rq-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media(max-width:640px){.rq{grid-template-columns:1fr}}
+</style>
+<p class="ov-eyebrow">Request a call</p>
+<h2 class="ov-h2" id="request-h">Request a free 30-minute Growth Conversation</h2>
+<p class="ov-p">Send this short form and Dean replies within one business day to confirm a time. Prefer to pick your own slot? <a href="https://calendar.app.google/5v6oNJ8jHkWMVzTTA" target="_blank" rel="noopener">Open the calendar</a>.</p>
+<form id="request-form" class="rq" action="https://formsubmit.co/dean.reid@optivusprof.ca" method="POST">
+<input type="hidden" name="_subject" value="[Optivus lead] Growth Conversation request">
+<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+<label for="rq-name">Your name<input id="rq-name" name="name" type="text" autocomplete="name" required maxlength="100"></label>
+<label for="rq-email">Work email<input id="rq-email" name="email" type="email" autocomplete="email" required maxlength="150"></label>
+<label for="rq-company">Company<input id="rq-company" name="company" type="text" autocomplete="organization" required maxlength="150"></label>
+<label for="rq-revenue">Annual revenue<select id="rq-revenue" name="revenue" required><option value="">Choose one</option><option>Under $2M</option><option>$2M to $5M</option><option>$5M to $10M</option><option>Over $10M</option></select></label>
+<label class="full" for="rq-problem"><b>What's holding growth back? <span>(optional)</span></b><textarea id="rq-problem" name="problem" maxlength="2000"></textarea></label>
+<label class="full" for="rq-times"><b>Days and times that suit you <span>(optional, Mountain Time)</span></b><input id="rq-times" name="preferred_times" type="text" maxlength="200" placeholder="For example: Tuesday or Thursday morning"></label>
+<div class="rq-hp" aria-hidden="true"><label for="rq-hp">Leave this field empty<input id="rq-hp" name="_honey" type="text" tabindex="-1" autocomplete="off"></label></div>
+<button type="submit" class="ov-btn">Send Request</button>
+<p id="request-status" class="full" role="alert"></p>
+<small class="full">Your details are used only to reply and prepare for the call. <a href="privacy-policy.html">Privacy</a></small>
+</form>
+</div></section>
 <section class="ov-sec " aria-label="Contact details"><div class="ov-in">
 <p class="ov-eyebrow">How to reach us</p>
 <h2 class="ov-h2">Contact details</h2>
@@ -2313,7 +2349,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="ov-sec alt" aria-label="Where to start"><div class="ov-in">
 <p class="ov-eyebrow">Not ready to talk yet?</p>
 <h2 class="ov-h2">Start with what's on the site</h2>
-<ul class="ov-list"><li><a href="growth-discovery.html">Growth Discovery</a>: the two-week starting point, from $6,200</li><li><a href="sample-growth-discovery-readout.html">Sample readout</a>: what you receive at the end of it</li><li><a href="our-work.html">Our Work</a>: case studies from roles Dean led</li><li><a href="fractional-cmo-cost-canada.html">Fractional CMO cost in Canada</a>: how fees are set</li></ul>
+<ul class="ov-list"><li><a href="growth-discovery.html">Growth Discovery</a>: the two-week starting point, from $6,200</li><li><a href="two-week-marketing-diagnostic.html">The two-week marketing diagnostic</a>: what it covers and who it suits</li><li><a href="month-to-month-marketing-leadership.html">Month-to-month marketing leadership</a>: one leader for your team and agencies</li><li><a href="sample-growth-discovery-readout.html">Sample readout</a>: what you receive at the end of it</li><li><a href="our-work.html">Our Work</a>: case studies from roles Dean led</li><li><a href="fractional-cmo-cost-canada.html">Fractional CMO cost in Canada</a>: how fees are set</li></ul>
 </div></section>
 </main>
 
