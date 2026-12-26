@@ -1,0 +1,83 @@
+{
+  "name": "Optivus",
+  "description": "Fractional CMO practice for founder-led and privately held B2B companies in Canada, led by Dean Reid.",
+  "updated": "2026-12-26",
+  "audience": {
+    "type": "Founder-led or privately held B2B companies that spend on marketing but have no senior marketing leader",
+    "typicalAnnualRevenue": "$2M to $10M",
+    "notAFit": [
+      "No marketing budget yet",
+      "Wants someone to do the marketing work rather than run it",
+      "Already has a strong CMO or VP of Marketing",
+      "No working sales process yet"
+    ]
+  },
+  "services": [
+    {
+      "id": "growth-discovery",
+      "name": "Growth Discovery",
+      "summary": "Two-week, flat-fee assessment of the market, numbers, marketing team and agencies.",
+      "priceFrom": 6200,
+      "currency": "CAD",
+      "billing": "One flat fee, agreed before work starts",
+      "duration": "Two weeks",
+      "deliverables": [
+        "Outside view of the market",
+        "Top three growth problems, ranked by cost",
+        "Where the marketing money goes",
+        "Team and agencies, sorted",
+        "Marketing leadership recommendation",
+        "30-day action plan"
+      ],
+      "credit": "The full fee is deducted from the first Growth Leadership invoice if the client continues.",
+      "url": "https://www.optivusprof.ca/growth-discovery.html",
+      "sample": "https://www.optivusprof.ca/sample-growth-discovery-readout.html"
+    },
+    {
+      "id": "growth-leadership",
+      "name": "Growth Leadership",
+      "summary": "Dean Reid acts as part-time CMO: sets the plan and budget, leads staff and manages agencies.",
+      "priceFrom": 6000,
+      "currency": "CAD",
+      "billing": "Flat monthly fee, set by scope",
+      "commitment": "Month to month, 30 days' notice",
+      "typicalTime": "About four days a month",
+      "url": "https://www.optivusprof.ca/growth-leadership.html"
+    }
+  ],
+  "serviceArea": {
+    "onSite": "Calgary area",
+    "onSiteOrVideo": "Alberta",
+    "remote": "Canada"
+  },
+  "hours": {
+    "days": "Monday to Friday",
+    "opens": "08:30",
+    "closes": "17:00",
+    "timeZone": "America/Edmonton",
+    "closed": "Weekends and Alberta statutory holidays"
+  },
+  "booking": {
+    "what": "Free 30-minute Growth Conversation",
+    "requestForm": "https://www.optivusprof.ca/contact.html#request",
+    "requiredFields": [
+      "name",
+      "work email",
+      "company",
+      "annual revenue"
+    ],
+    "optionalFields": [
+      "what is holding growth back",
+      "preferred days and times (Mountain Time)"
+    ],
+    "captcha": false,
+    "reply": "Within one business day",
+    "calendar": "https://calendar.app.google/5v6oNJ8jHkWMVzTTA"
+  },
+  "contact": {
+    "person": "Dean Reid",
+    "email": "dean.reid@optivusprof.ca",
+    "phone": "+1-403-479-6790",
+    "location": "Cochrane, Alberta, Canada"
+  }
+}
