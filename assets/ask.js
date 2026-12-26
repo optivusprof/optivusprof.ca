@@ -7,6 +7,8 @@
   var QA = [
     { q: "What does it cost?", k: "cost price pricing fee fees much rate budget expensive afford charge quote retainer",
       a: "Growth Discovery starts at $6,200, a flat fee for two weeks. Growth Leadership starts from $6,000 a month, set by scope and agreed before work starts. If you continue, the full Discovery fee is deducted from your first monthly invoice.", l: ["growth-discovery.html", "Growth Discovery"] },
+    { q: "Any discounts or promotions?", k: "discount discounts promotion promotions promo deal deals offer offers coupon code sale credit credited free",
+      a: "There's no time-limited promotion or discount code right now. Two standing offers apply to everyone. The first 30-minute Growth Conversation is free. And if you continue from a Growth Discovery into Growth Leadership, the full Discovery fee (from $6,200) is deducted from your first monthly invoice. There's no end date on either one.", l: ["growth-discovery.html#faq", "Growth Discovery FAQ"] },
     { q: "Is my company a fit?", k: "fit who for size revenue company founder b2b industry right suit small qualify",
       a: "Optivus works with founder-led and privately held B2B companies, most often with $2M to $10M in revenue, that already spend on marketing but have nobody senior in charge of it. It isn't a fit if you want someone to do the marketing work itself, or you already have a strong CMO.", l: ["growth-leadership.html#fit", "Who it's for"] },
     { q: "What's in a Growth Discovery?", k: "discovery include included take deliverables deliverable get audit assessment diagnostic two weeks readout action plan",
