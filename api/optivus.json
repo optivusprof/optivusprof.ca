@@ -45,6 +45,14 @@
       "url": "https://www.optivusprof.ca/growth-leadership.html"
     }
   ],
+  "promotions": {
+    "timeLimited": "None at this time",
+    "standingOffers": [
+      "The first 30-minute Growth Conversation is free",
+      "The full Growth Discovery fee is deducted from the first Growth Leadership invoice if the client continues"
+    ],
+    "endDate": "None"
+  },
   "serviceArea": {
     "onSite": "Calgary area",
     "onSiteOrVideo": "Alberta",
